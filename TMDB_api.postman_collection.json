@@ -1,0 +1,1449 @@
+{
+  "info": {
+    "_postman_id": "8890e799-b11d-467e-b217-535e99cd4fb1",
+    "name": "TMDB_api",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "34971624"
+  },
+  "item": [
+    {
+      "name": "Get movie 550",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "api_key",
+            "value": "df64d9308c538fd0174ce45793eff52f"
+          },
+          {
+            "key": "bearer_token",
+            "value": "{{json_web_token_0h7b}}"
+          }
+        ],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/movie/550",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "movie",
+            "550"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get movie 550",
+          "originalRequest": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "api_key",
+                "value": "df64d9308c538fd0174ce45793eff52f"
+              },
+              {
+                "key": "bearer_token",
+                "value": "{{json_web_token_0h7b}}"
+              }
+            ],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/movie/550",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "movie",
+                "550"
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:15:30 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"111c28c7ab1e305d7a09cc9317da58836f005c434164fc2e9ffbc8ff0e757ae3\""
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=10132"
+            },
+            {
+              "key": "x-cache",
+              "value": "Hit from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 cbfb07f178c3c799671e18d12c1b76c0.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "hOthR5pqdAJod5kYVdx0-elg4Z6BWa5qRL2KQzkJo4Y2AxxtF15zrA=="
+            },
+            {
+              "key": "age",
+              "value": "1597"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"adult\": false,\n  \"backdrop_path\": \"/c6OLXfKAk5BKeR6broC8pYiCquX.jpg\",\n  \"belongs_to_collection\": null,\n  \"budget\": 63000000,\n  \"genres\": [\n    {\n      \"id\": 18,\n      \"name\": \"Drama\"\n    },\n    {\n      \"id\": 53,\n      \"name\": \"Thriller\"\n    }\n  ],\n  \"homepage\": \"https://www.20thcenturystudios.com/movies/fight-club\",\n  \"id\": 550,\n  \"imdb_id\": \"tt0137523\",\n  \"origin_country\": [\n    \"US\"\n  ],\n  \"original_language\": \"en\",\n  \"original_title\": \"Fight Club\",\n  \"overview\": \"A ticking-time-bomb insomniac and a slippery soap salesman channel primal male aggression into a shocking new form of therapy. Their concept catches on, with underground \\\"fight clubs\\\" forming in every town, until an eccentric gets in the way and ignites an out-of-control spiral toward oblivion.\",\n  \"popularity\": 57.2225,\n  \"poster_path\": \"/jSziioSwPVrOy9Yow3XhWIBDjq1.jpg\",\n  \"production_companies\": [\n    {\n      \"id\": 711,\n      \"logo_path\": \"/tEiIH5QesdheJmDAqQwvtN60727.png\",\n      \"name\": \"Fox 2000 Pictures\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 508,\n      \"logo_path\": \"/4sGWXoboEkWPphI6es6rTmqkCBh.png\",\n      \"name\": \"Regency Enterprises\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 4700,\n      \"logo_path\": \"/A32wmjrs9Psf4zw0uaixF0GXfxq.png\",\n      \"name\": \"Linson Entertainment\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 25,\n      \"logo_path\": \"/nM2MfoMqzJQRiSynsDabOtFKetD.png\",\n      \"name\": \"20th Century Fox\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 20555,\n      \"logo_path\": \"/hD8yEGUBlHOcfHYbujp71vD8gZp.png\",\n      \"name\": \"Taurus Film\",\n      \"origin_country\": \"DE\"\n    }\n  ],\n  \"production_countries\": [\n    {\n      \"iso_3166_1\": \"DE\",\n      \"name\": \"Germany\"\n    },\n    {\n      \"iso_3166_1\": \"US\",\n      \"name\": \"United States\"\n    }\n  ],\n  \"release_date\": \"1999-10-15\",\n  \"revenue\": 100853753,\n  \"runtime\": 139,\n  \"softcore\": false,\n  \"spoken_languages\": [\n    {\n      \"english_name\": \"English\",\n      \"iso_639_1\": \"en\",\n      \"name\": \"English\"\n    }\n  ],\n  \"status\": \"Released\",\n  \"tagline\": \"Mischief. Mayhem. Soap.\",\n  \"title\": \"Fight Club\",\n  \"video\": false,\n  \"vote_average\": 8.438,\n  \"vote_count\": 33735\n}"
+        }
+      ]
+    },
+    {
+      "name": "Search film 'Inception'",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              ""
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/search/movie?query=inception&\nlanguage=en-US",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "search",
+            "movie"
+          ],
+          "query": [
+            {
+              "key": "query",
+              "value": "inception"
+            },
+            {
+              "key": "\nlanguage",
+              "value": "en-US"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Search film 'Inception'",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/search/movie?query=inception&\nlanguage=en-US",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "search",
+                "movie"
+              ],
+              "query": [
+                {
+                  "key": "query",
+                  "value": "inception"
+                },
+                {
+                  "key": "\nlanguage",
+                  "value": "en-US"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:11:15 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"2947ded8de58ce1a4edc8a124be10996da388d02862de588a1739b8ebed41582\""
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=14887"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "x-cache",
+              "value": "Hit from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 cbfb07f178c3c799671e18d12c1b76c0.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "y9ljxO0nhdrD8I7Be5bN5x3jjeCO8f7vw1bpQVINRw5Mx1LYOTIS1A=="
+            },
+            {
+              "key": "age",
+              "value": "1945"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"page\": 1,\n  \"results\": [\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg\",\n      \"genre_ids\": [\n        28,\n        878,\n        80\n      ],\n      \"id\": 27205,\n      \"title\": \"Inception\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Inception\",\n      \"overview\": \"Cobb, a skilled thief who commits corporate espionage by infiltrating the subconscious of his targets is offered a chance to regain his old life as payment for a task considered to be impossible: \\\"inception\\\", the implantation of another person's idea into a target's subconscious.\",\n      \"popularity\": 81.1485,\n      \"poster_path\": \"/ljsZTbVsrQSqZgWeep2B1QiDKuh.jpg\",\n      \"release_date\": \"2010-07-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.372,\n      \"vote_count\": 41210\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        35\n      ],\n      \"id\": 542438,\n      \"title\": \"Bikini Inception\",\n      \"original_language\": \"xx\",\n      \"original_title\": \"Bikini Inception\",\n      \"overview\": \"Two flunky Janitors in an Arctic Lab perform unauthorized experiments transporting them to a beach dream world in Malibu California w/50 beautiful young girls and a female Brazilian PhD Student wearing only a bra and panties. A '67 Muscle car races chases horses guns fights surfing, sumo wrestler, wolf monster, underwater scenes tons of gorgeous models. Sexy sci-fi fun.\",\n      \"popularity\": 2.5596,\n      \"poster_path\": \"/mNASlEOFX2c9upxaSbgeKFvIr1L.jpg\",\n      \"release_date\": \"2015-05-19\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 5,\n      \"vote_count\": 5\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/x7ZzkFECLu9JUiKGzj52TWlnwir.jpg\",\n      \"genre_ids\": [\n        18\n      ],\n      \"id\": 1359046,\n      \"title\": \"Inception\",\n      \"original_language\": \"mn\",\n      \"original_title\": \"Эхлэл\",\n      \"overview\": \"This film shows how ordinary people work to build the Erdenet factory, and how the finished product becomes the result of collective labor, and tells about the friendship of workers from Mongolia.\",\n      \"popularity\": 1.1619,\n      \"poster_path\": null,\n      \"release_date\": \"1980-01-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/p8K8Z4yjaslJx5mTsIC5L6LJxQB.jpg\",\n      \"genre_ids\": [\n        16,\n        28,\n        53,\n        878\n      ],\n      \"id\": 64956,\n      \"title\": \"Inception: The Cobol Job\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Inception: The Cobol Job\",\n      \"overview\": \"Cobb, Arthur and Nash are enlisted by Cobol Engineering.\",\n      \"popularity\": 1.8339,\n      \"poster_path\": \"/sNxqwtyHMNQwKWoFYDqcYTui5Ok.jpg\",\n      \"release_date\": \"2010-12-07\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.242,\n      \"vote_count\": 324\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        35,\n        878,\n        80\n      ],\n      \"id\": 1866815,\n      \"title\": \"Outception: A Parody Of Inception\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Outception: A Parody Of Inception\",\n      \"overview\": \"Outception, a parody of Inception, follows Alex, who goes into his mind to combat his gambling addiction after he lost all his money. He travels to his school memories to find the root of the problem with the help of the Inceptionist and a secret agent.\",\n      \"popularity\": 1.403,\n      \"poster_path\": \"/m27JrDMQwKAALEIWXULtjbNgEje.jpg\",\n      \"release_date\": \"2024-12-18\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 10,\n      \"vote_count\": 1\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [],\n      \"id\": 250845,\n      \"title\": \"WWA The Inception\",\n      \"original_language\": \"en\",\n      \"original_title\": \"WWA The Inception\",\n      \"overview\": \"The first World Wrestling Allstars pay per view, live from Sydney, Australia! A tournament titled \\\"7 Deadly Sins\\\", each round having a stipulation match, the winner will be crowned the first ever WWA Heavyweight Champion! Wrestlers such as Jeff Jarrett, Road Dogg, Jerry Lawler all compete in the tournament, with the WWA Commissioner, Bret Hart not too far away to make sure nothing gets to far out of hand!\",\n      \"popularity\": 1.1116,\n      \"poster_path\": null,\n      \"release_date\": \"2001-10-26\",\n      \"softcore\": false,\n      \"video\": true,\n      \"vote_average\": 3.8,\n      \"vote_count\": 6\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/JeGkRdNsOuMrgwBdtB0hp763MU.jpg\",\n      \"genre_ids\": [\n        18,\n        53\n      ],\n      \"id\": 613092,\n      \"title\": \"The Crack: Inception\",\n      \"original_language\": \"es\",\n      \"original_title\": \"El crack cero\",\n      \"overview\": \"Madrid, Spain, 1975; shortly after the end of the Franco dictatorship. Six months after the mysterious death of his lover, a prestigious tailor, a married woman visits the office of the young Germán Areta, a former police officer turned private detective, to request his professional services.\",\n      \"popularity\": 1.9034,\n      \"poster_path\": \"/kzgPu2CMxBr4YZZxC1Off4cUfR9.jpg\",\n      \"release_date\": \"2019-10-04\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.7,\n      \"vote_count\": 40\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [],\n      \"id\": 1644507,\n      \"title\": \"The Kawayoku Inception\",\n      \"original_language\": \"en\",\n      \"original_title\": \"The Kawayoku Inception\",\n      \"overview\": \"Human rights violations and onlyfans streamers, unboxing and sniping, #pewpew and #militarycurves, war and ahegao.\",\n      \"popularity\": 0.5559,\n      \"poster_path\": \"/sBFzjkDW8Lusa5wk7XFPo0vHJP3.jpg\",\n      \"release_date\": \"2020-03-01\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/jEX1X905eJHUOlDp5ZDPOV2kdUI.jpg\",\n      \"genre_ids\": [\n        18\n      ],\n      \"id\": 1524492,\n      \"title\": \"The Inception of Seeking\",\n      \"original_language\": \"zh\",\n      \"original_title\": \"伊始之尋\",\n      \"overview\": \"After losing loved ones in a disaster, Xingru clashes with her practical brother. When she secretly brings home a mysterious cat, tensions erupt. Facing another looming disaster, Xingru chooses freedom, following the cat to a moonlit forest where she finds peace amid chaos.\",\n      \"popularity\": 0.7368,\n      \"poster_path\": \"/bNIQyISwardLN2vtYtnasMRVPQk.jpg\",\n      \"release_date\": \"2025-05-17\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/e3jSbxkjF04mLndsvg4NnAQN5hs.jpg\",\n      \"genre_ids\": [\n        18,\n        10751\n      ],\n      \"id\": 1747666,\n      \"title\": \"Insha Allah: An Inception at Closure\",\n      \"original_language\": \"ta\",\n      \"original_title\": \"Insha Allah: An Inception at Closure\",\n      \"overview\": \"Insha Allah explores the domestic lives of Muslim blue-collar workers to shed light on the philosophy behind the Islamic way of life, contrasting the experiences of those who fulfill the five duties of Islam with those who do not.\",\n      \"popularity\": 0.7426,\n      \"poster_path\": \"/7Wn58hXRfUjMasXTOHcB8Ra7W0Z.jpg\",\n      \"release_date\": \"2019-09-25\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        10402\n      ],\n      \"id\": 973484,\n      \"title\": \"Inception: Music from the Motion Picture\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Inception: Music from the Motion Picture\",\n      \"overview\": \"The Special Features Blu-ray disc contains a lossless DTS-HD MA 5.1 surround mix of the Inception soundtrack.\",\n      \"popularity\": 0.5014,\n      \"poster_path\": \"/7uM4DyRVAcgagvhZoWrkrqMPbqV.jpg\",\n      \"release_date\": \"2010-12-07\",\n      \"softcore\": false,\n      \"video\": true,\n      \"vote_average\": 7,\n      \"vote_count\": 3\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [],\n      \"id\": 350632,\n      \"title\": \"The Inception of Dramatic Representation\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Nātyārambham\",\n      \"overview\": \"On certain Adavus: the basic steps in Bharatanatyam. The first part covers Tatta Adavu, Natta Adavu, Visharu Adavu , Tatti Metti Adavu and Teermanam Adavu.\",\n      \"popularity\": 0.6799,\n      \"poster_path\": null,\n      \"release_date\": \"\",\n      \"softcore\": false,\n      \"video\": true,\n      \"vote_average\": 5.8,\n      \"vote_count\": 3\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        99,\n        18\n      ],\n      \"id\": 1370380,\n      \"title\": \"Syndrome Halla, the Inception of Croatian Professional Film – Born to Die\",\n      \"original_language\": \"hr\",\n      \"original_title\": \"Sindrom Halla, začetak hrvatskog profesionalnog filma – rođenog da umre\",\n      \"overview\": \"One hundred years after the invention of film, Croatian film icon Mr. Fulir, who serves as the author’s alter-ego, comes up with the Faustian idea to bring back his youth. With a group of famous actors, he enthusiastically attempts to remake lost Croatian films from the silent era.\",\n      \"popularity\": 0.752,\n      \"poster_path\": null,\n      \"release_date\": \"2017-01-01\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    }\n  ],\n  \"total_pages\": 1,\n  \"total_results\": 13\n}"
+        }
+      ]
+    },
+    {
+      "name": "Search tv show 'breaking bad'",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/search/tv?query=breaking+bad&language=en-US",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "search",
+            "tv"
+          ],
+          "query": [
+            {
+              "key": "query",
+              "value": "breaking+bad"
+            },
+            {
+              "key": "language",
+              "value": "en-US"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Search tv show 'breaking bad'",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/search/tv?query=breaking+bad&\nlanguage=en-US",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "search",
+                "tv"
+              ],
+              "query": [
+                {
+                  "key": "query",
+                  "value": "breaking+bad"
+                },
+                {
+                  "key": "\nlanguage",
+                  "value": "en-US"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:12:15 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"d865e793b535a4b763e3cba1e1bf4309fe53952b7e5fdfc3d5e427501d294b93\""
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=2130"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 a793b77009a68cb6170b666ebe61d66a.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "ltDyrjRlXSNXHv8nUPSP2cu_fZhQjSCNvBFj8haO-9zS01PH4qNR6g=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"page\": 1,\n  \"results\": [\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/tsRy63Mu5cu8etL1X7ZLyf7UP1M.jpg\",\n      \"genre_ids\": [\n        18,\n        80\n      ],\n      \"id\": 1396,\n      \"origin_country\": [\n        \"US\"\n      ],\n      \"original_language\": \"en\",\n      \"original_name\": \"Breaking Bad\",\n      \"overview\": \"Walter White, a New Mexico chemistry teacher, is diagnosed with Stage III cancer and given a prognosis of only two years left to live. He becomes filled with a sense of fearlessness and an unrelenting desire to secure his family's financial future at any cost as he enters the dangerous world of drugs and crime.\",\n      \"popularity\": 149.8152,\n      \"poster_path\": \"/anFx9aTOOYqgS3v7x3R84Kz67ly.jpg\",\n      \"first_air_date\": \"2008-01-20\",\n      \"softcore\": false,\n      \"name\": \"Breaking Bad\",\n      \"vote_average\": 8.963,\n      \"vote_count\": 19440\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        18,\n        9648\n      ],\n      \"id\": 232533,\n      \"origin_country\": [\n        \"CN\"\n      ],\n      \"original_language\": \"zh\",\n      \"original_name\": \"绝命卦师\",\n      \"overview\": \"During the Ming Dynasty, the emperor sets out for Xinjiang to advocate peace. Shortly after his absence, mysterious occurrences plague the palace and Daoist Tian Mu Tong is called to cast out demons. Together with eunuch Xiao Mo Gu and Jin Yi Wei leader Yun Xiang Rong, Mu Tong uncovers deep dark secrets and conspiracies hidden within conspiracies.\",\n      \"popularity\": 2.1387,\n      \"poster_path\": \"/n8dKkbPkdEPFCFmjNvrUl1gUAYr.jpg\",\n      \"first_air_date\": \"2016-04-11\",\n      \"softcore\": false,\n      \"name\": \"Breaking Bad Fortune Teller\",\n      \"vote_average\": 7.5,\n      \"vote_count\": 1\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [\n        35,\n        80,\n        18\n      ],\n      \"id\": 337563,\n      \"origin_country\": [\n        \"IT\"\n      ],\n      \"original_language\": \"it\",\n      \"original_name\": \"Breaking Bad: Original Minisodes\",\n      \"overview\": \"\",\n      \"popularity\": 2.201,\n      \"poster_path\": \"/dMXwKX2u98yuAXrslSRmteztMoE.jpg\",\n      \"first_air_date\": \"2009-02-17\",\n      \"softcore\": false,\n      \"name\": \"Breaking Bad: Original Minisodes\",\n      \"vote_average\": 6,\n      \"vote_count\": 1\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": null,\n      \"genre_ids\": [],\n      \"id\": 326283,\n      \"origin_country\": [\n        \"US\"\n      ],\n      \"original_language\": \"en\",\n      \"original_name\": \"Breaking the Deal with My Hockey Bad Boy\",\n      \"overview\": \"Jane has a crush on stepbrother Nate. Her enemy Zach Gates discovers this secret. When Nate's girlfriend Melissa threatens to expose Jane's story, Zach suggests they fake date to protect her. Their pretense leads to unexpected feelings.\",\n      \"popularity\": 0.5597,\n      \"poster_path\": \"/cjvq9nh9oVMC2ike0s6L9f72pZF.jpg\",\n      \"first_air_date\": \"2025-06-08\",\n      \"softcore\": false,\n      \"name\": \"Breaking the Deal with My Hockey Bad Boy\",\n      \"vote_average\": 0,\n      \"vote_count\": 0\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/pXdkJvhBcPf8oEj831ASMkLPXKT.jpg\",\n      \"genre_ids\": [\n        16,\n        80,\n        35,\n        10751\n      ],\n      \"id\": 302540,\n      \"origin_country\": [\n        \"US\"\n      ],\n      \"original_language\": \"en\",\n      \"original_name\": \"The Bad Guys: The Series\",\n      \"overview\": \"How did the Bad Guys break into the bad guy business in the first place? Find out in this hilarious prequel series set before the hit films.\",\n      \"popularity\": 10.5295,\n      \"poster_path\": \"/1F19BFivPc2N3sXJ4461cWsrK33.jpg\",\n      \"first_air_date\": \"2025-11-06\",\n      \"softcore\": false,\n      \"name\": \"The Bad Guys: The Series\",\n      \"vote_average\": 6.952,\n      \"vote_count\": 42\n    }\n  ],\n  \"total_pages\": 1,\n  \"total_results\": 5\n}"
+        }
+      ]
+    },
+    {
+      "name": "Search by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/movie/969681",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "movie",
+            "969681"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Search by ID",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/movie/969681",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "movie",
+                "969681"
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:15:56 GMT"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=19330"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"a351dfb2e6365e445577c97d5777e71b6fd5cccbfcd041d68244e20c8cdaa78e\""
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "kMGXiOtrg9ZP9bQh9qNRJiV1o8TPopHxUTdkiGHwSk5fW-3G_ZRj2g=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"adult\": false,\n  \"backdrop_path\": \"/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg\",\n  \"belongs_to_collection\": {\n    \"id\": 531241,\n    \"name\": \"Spider-Man (MCU) Collection\",\n    \"poster_path\": \"/nogV4th2P5QWYvQIMiWHj4CFLU9.jpg\",\n    \"backdrop_path\": \"/kPzNNNvdcXfQHqa8wf2pHT5rYs5.jpg\"\n  },\n  \"budget\": 225000000,\n  \"genres\": [\n    {\n      \"id\": 878,\n      \"name\": \"Science Fiction\"\n    },\n    {\n      \"id\": 28,\n      \"name\": \"Action\"\n    },\n    {\n      \"id\": 12,\n      \"name\": \"Adventure\"\n    }\n  ],\n  \"homepage\": \"https://spidermanbrandnewday.movie\",\n  \"id\": 969681,\n  \"imdb_id\": \"tt22084616\",\n  \"origin_country\": [\n    \"US\"\n  ],\n  \"original_language\": \"en\",\n  \"original_title\": \"Spider-Man: Brand New Day\",\n  \"overview\": \"Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\",\n  \"popularity\": 254.0426,\n  \"poster_path\": \"/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg\",\n  \"production_companies\": [\n    {\n      \"id\": 420,\n      \"logo_path\": \"/mIkZDuulwMPzESbzF9lg3rD8CcO.png\",\n      \"name\": \"Marvel Studios\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 5,\n      \"logo_path\": \"/71BqEFAF4V3qjjMPCpLuyJFB9A.png\",\n      \"name\": \"Columbia Pictures\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 84041,\n      \"logo_path\": \"/nw4kyc29QRpNtFbdsBHkRSFavvt.png\",\n      \"name\": \"Pascal Pictures\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 22213,\n      \"logo_path\": \"/qx9K6bFWJupwde0xQDwOvXkOaL8.png\",\n      \"name\": \"TSG Entertainment\",\n      \"origin_country\": \"US\"\n    }\n  ],\n  \"production_countries\": [\n    {\n      \"iso_3166_1\": \"US\",\n      \"name\": \"United States\"\n    }\n  ],\n  \"release_date\": \"2026-07-29\",\n  \"revenue\": 2541099782,\n  \"runtime\": 145,\n  \"softcore\": false,\n  \"spoken_languages\": [\n    {\n      \"english_name\": \"English\",\n      \"iso_639_1\": \"en\",\n      \"name\": \"English\"\n    }\n  ],\n  \"status\": \"Released\",\n  \"tagline\": \"A brand new day starts now.\",\n  \"title\": \"Spider-Man: Brand New Day\",\n  \"video\": false,\n  \"vote_average\": 8.393,\n  \"vote_count\": 7997\n}"
+        }
+      ]
+    },
+    {
+      "name": "search /for credits",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/movie/969681/credits",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "movie",
+            "969681",
+            "credits"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "search /for credits",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/movie/{{obsession_movie_id}}/credits",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "movie",
+                "{{obsession_movie_id}}",
+                "credits"
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:16:32 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"148742834113577a41ada5d61402dc30aedc86c29eee932ee9f308647eaae599\""
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=24757"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "3FtAw5auT2tMTXcZLUZ0vyScUI8EX3bobaCPPiBKw2ecYYrUvC6ZBA=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"id\": 1339713,\n  \"cast\": [\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1561370,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Michael Johnston\",\n      \"original_name\": \"Michael Johnston\",\n      \"popularity\": 2.7931,\n      \"profile_path\": \"/fbpcCkBzu43kMdlXxEAMuLhseL8.jpg\",\n      \"cast_id\": 58,\n      \"character\": \"Bear\",\n      \"credit_id\": \"68bb69c6bce7b2a2989bfb98\",\n      \"order\": 0\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 2638587,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Inde Navarrette\",\n      \"original_name\": \"Inde Navarrette\",\n      \"popularity\": 9.9891,\n      \"profile_path\": \"/8mYBaOximzwBgXOYRzbS6eUnoMX.jpg\",\n      \"cast_id\": 5,\n      \"character\": \"Nikki\",\n      \"credit_id\": \"68add813dfa562a3e2548ff2\",\n      \"order\": 1\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2823609,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Cooper Tomlinson\",\n      \"original_name\": \"Cooper Tomlinson\",\n      \"popularity\": 1.9631,\n      \"profile_path\": \"/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg\",\n      \"cast_id\": 6,\n      \"character\": \"Ian\",\n      \"credit_id\": \"68add854da0435381d6cf4c9\",\n      \"order\": 2\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 1519711,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Megan Lawless\",\n      \"original_name\": \"Megan Lawless\",\n      \"popularity\": 2.6896,\n      \"profile_path\": \"/6qW63YEgB1qro01sM7T2HvhtFkh.jpg\",\n      \"cast_id\": 7,\n      \"character\": \"Sarah\",\n      \"credit_id\": \"68add862b63d261ce4449bca\",\n      \"order\": 3\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 28637,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Andy Richter\",\n      \"original_name\": \"Andy Richter\",\n      \"popularity\": 2.9718,\n      \"profile_path\": \"/5Qr7N6TzC8cI0ULxDm6EC5GpZ4C.jpg\",\n      \"cast_id\": 50,\n      \"character\": \"Carter\",\n      \"credit_id\": \"68bb678fe5b0c6eb7d94704d\",\n      \"order\": 4\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 3095494,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Haley Fitzgerald\",\n      \"original_name\": \"Haley Fitzgerald\",\n      \"popularity\": 0.558,\n      \"profile_path\": \"/xbKqZ5Epz0IaSCPLXDnByDACw2X.jpg\",\n      \"cast_id\": 54,\n      \"character\": \"Viola\",\n      \"credit_id\": \"68bb6946a0a80ad1114e5551\",\n      \"order\": 5\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1352948,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Darin Toonder\",\n      \"original_name\": \"Darin Toonder\",\n      \"popularity\": 1.1177,\n      \"profile_path\": \"/bD7Y9T7Y6XwDXjGJ8Suabyt1ZGo.jpg\",\n      \"cast_id\": 52,\n      \"character\": \"Harry\",\n      \"credit_id\": \"68bb6911b70c82581b9bfaf1\",\n      \"order\": 6\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 4030428,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Anthony Pavone\",\n      \"original_name\": \"Anthony Pavone\",\n      \"popularity\": 0.8848,\n      \"profile_path\": \"/hxiqY9gHgwXGYnXSD11Wacm5Nmi.jpg\",\n      \"cast_id\": 56,\n      \"character\": \"Reggie\",\n      \"credit_id\": \"68bb696d46a23182a29bfbc7\",\n      \"order\": 7\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 3592074,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Justice\",\n      \"original_name\": \"Justice\",\n      \"popularity\": 0.4296,\n      \"profile_path\": \"/YFxKf2HHJvyavQf54NO5wXFOJX.jpg\",\n      \"cast_id\": 53,\n      \"character\": \"Joe\",\n      \"credit_id\": \"68bb6931fdd786ebf99bff28\",\n      \"order\": 8\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5618033,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Anthony Casabianca\",\n      \"original_name\": \"Anthony Casabianca\",\n      \"popularity\": 0.5826,\n      \"profile_path\": \"/xNJUKqKQhMeyZ74erQvETr3AqV0.jpg\",\n      \"cast_id\": 55,\n      \"character\": \"Chris\",\n      \"credit_id\": \"68bb695db4b3bbb73b9bba58\",\n      \"order\": 9\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 5423994,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Chloe Breen\",\n      \"original_name\": \"Chloe Breen\",\n      \"popularity\": 0.5531,\n      \"profile_path\": \"/oKBTQeGcQBM5aHNHwAqVWPjDVfz.jpg\",\n      \"cast_id\": 51,\n      \"character\": \"Ruthie\",\n      \"credit_id\": \"68bb68f224af1eee5498b31d\",\n      \"order\": 10\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 3729434,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Malcolm Kelner\",\n      \"original_name\": \"Malcolm Kelner\",\n      \"popularity\": 0.931,\n      \"profile_path\": \"/xlojlX1dlu1OY0Vf2owDWv5PV3l.jpg\",\n      \"cast_id\": 57,\n      \"character\": \"Bartender\",\n      \"credit_id\": \"68bb697c65e6732d2f9bbbc3\",\n      \"order\": 11\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 6242973,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Charles Santa Cruz\",\n      \"original_name\": \"Charles Santa Cruz\",\n      \"popularity\": 0.1153,\n      \"profile_path\": null,\n      \"cast_id\": 127,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169ea687f484d414d2a8c6\",\n      \"order\": 12\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 6242975,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Alex Maystrik\",\n      \"original_name\": \"Alex Maystrik\",\n      \"popularity\": 0.1449,\n      \"profile_path\": null,\n      \"cast_id\": 128,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169ebb385a719f1490f4b3\",\n      \"order\": 13\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 6242979,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Mariana Silva\",\n      \"original_name\": \"Mariana Silva\",\n      \"popularity\": 0.0578,\n      \"profile_path\": null,\n      \"cast_id\": 129,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169efc583cf883c5b4680d\",\n      \"order\": 14\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5657289,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Kyle Blumenthal\",\n      \"original_name\": \"Kyle Blumenthal\",\n      \"popularity\": 0.28,\n      \"profile_path\": null,\n      \"cast_id\": 62,\n      \"character\": \"Background\",\n      \"credit_id\": \"690ba4e3f4bc2e9e82b6956f\",\n      \"order\": 15\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4653191,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Jorge Luquin\",\n      \"original_name\": \"Jorge Luquin\",\n      \"popularity\": 0.1309,\n      \"profile_path\": null,\n      \"cast_id\": 130,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169f1c15ae961e86fce843\",\n      \"order\": 16\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 6318023,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Jose Herrera\",\n      \"original_name\": \"Jose Herrera\",\n      \"popularity\": 0.1779,\n      \"profile_path\": null,\n      \"cast_id\": 140,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43aad748d146ebffb1d2f3\",\n      \"order\": 17\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 3889803,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Emilio Flores\",\n      \"original_name\": \"Emilio Flores\",\n      \"popularity\": 0.2522,\n      \"profile_path\": null,\n      \"cast_id\": 158,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a49a1a714af3aedd7e0023d\",\n      \"order\": 18\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2055980,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Manny Liotta\",\n      \"original_name\": \"Manny Liotta\",\n      \"popularity\": 0.607,\n      \"profile_path\": \"/sMOebSAJzglALejW2rNuPI0ii5r.jpg\",\n      \"cast_id\": 118,\n      \"character\": \"Background\",\n      \"credit_id\": \"69ed8f2f4fd76f7f8dd4931b\",\n      \"order\": 19\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6242989,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Mai Chi Nguyen\",\n      \"original_name\": \"Mai Chi Nguyen\",\n      \"popularity\": 0.1119,\n      \"profile_path\": null,\n      \"cast_id\": 137,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a16a0454dabf82fe4779987\",\n      \"order\": 20\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6317662,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Tim Robinson\",\n      \"original_name\": \"Tim Robinson\",\n      \"popularity\": 0.2173,\n      \"profile_path\": null,\n      \"cast_id\": 139,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a4367e5837d6083255758a3\",\n      \"order\": 21\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6242988,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Evan Brown\",\n      \"original_name\": \"Evan Brown\",\n      \"popularity\": 0.1197,\n      \"profile_path\": null,\n      \"cast_id\": 135,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169ffea737f5feae27adc0\",\n      \"order\": 22\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 6242984,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Maddi Hulburt\",\n      \"original_name\": \"Maddi Hulburt\",\n      \"popularity\": 0.0981,\n      \"profile_path\": null,\n      \"cast_id\": 133,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169f961f83d2f623779ac4\",\n      \"order\": 23\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6242982,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Jacob Stephens\",\n      \"original_name\": \"Jacob Stephens\",\n      \"popularity\": 0.1311,\n      \"profile_path\": null,\n      \"cast_id\": 132,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169f817734c8e6f790f55e\",\n      \"order\": 24\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 2439145,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Skyler Zurn\",\n      \"original_name\": \"Skyler Zurn\",\n      \"popularity\": 0.3279,\n      \"profile_path\": null,\n      \"cast_id\": 131,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a169f64deb968de29b4673b\",\n      \"order\": 25\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2317662,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Danielle Krett\",\n      \"original_name\": \"Danielle Krett\",\n      \"popularity\": 0.0663,\n      \"profile_path\": null,\n      \"cast_id\": 93,\n      \"character\": \"Background\",\n      \"credit_id\": \"69c0e8d21f168610d713c29b\",\n      \"order\": 26\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2495192,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Dylan Michael Searle\",\n      \"original_name\": \"Dylan Michael Searle\",\n      \"popularity\": 0.1217,\n      \"profile_path\": \"/iY6FI27HnsKs09Tmcio4tZHcqy6.jpg\",\n      \"cast_id\": 138,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a285dc8e6ab2892a212cd40\",\n      \"order\": 27\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5832174,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Matthew Jackson\",\n      \"original_name\": \"Matthew Jackson\",\n      \"popularity\": 0.2677,\n      \"profile_path\": null,\n      \"cast_id\": 80,\n      \"character\": \"Background\",\n      \"credit_id\": \"69217664f9584fbc7c1869ed\",\n      \"order\": 28\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318026,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Itzel Ximena Gonzalez\",\n      \"original_name\": \"Itzel Ximena Gonzalez\",\n      \"popularity\": 0.0605,\n      \"profile_path\": null,\n      \"cast_id\": 142,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ab75e6784cfd9dbc6138\",\n      \"order\": 29\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318027,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Evan Lugo\",\n      \"original_name\": \"Evan Lugo\",\n      \"popularity\": 0.0229,\n      \"profile_path\": null,\n      \"cast_id\": 143,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ab9748d146ebffb1d315\",\n      \"order\": 30\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5620276,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Kevin Kim\",\n      \"original_name\": \"Kevin Kim\",\n      \"popularity\": 0.0659,\n      \"profile_path\": null,\n      \"cast_id\": 144,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43abb40cc6d8fd5fa538b7\",\n      \"order\": 31\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4905686,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Dannell Brown\",\n      \"original_name\": \"Dannell Brown\",\n      \"popularity\": 0.0914,\n      \"profile_path\": null,\n      \"cast_id\": 145,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43abcce6784cfd9dbc613c\",\n      \"order\": 32\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133216,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Dario Ramos\",\n      \"original_name\": \"Dario Ramos\",\n      \"popularity\": 0.0367,\n      \"profile_path\": null,\n      \"cast_id\": 146,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43abe4a38253c4d7f65606\",\n      \"order\": 33\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318030,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Gabriel Rubalcava\",\n      \"original_name\": \"Gabriel Rubalcava\",\n      \"popularity\": 0.0699,\n      \"profile_path\": null,\n      \"cast_id\": 147,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43abf788aeac2e77f658fc\",\n      \"order\": 34\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 4653184,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Sabina Tenorio\",\n      \"original_name\": \"Sabina Tenorio\",\n      \"popularity\": 0.1827,\n      \"profile_path\": \"/1l6OWPAO94BahAhgCHU3hUgsvBm.jpg\",\n      \"cast_id\": 117,\n      \"character\": \"Background\",\n      \"credit_id\": \"69e322c363496b87670d12bf\",\n      \"order\": 35\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 3920227,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Claudio Parrone Jr.\",\n      \"original_name\": \"Claudio Parrone Jr.\",\n      \"popularity\": 0.1446,\n      \"profile_path\": null,\n      \"cast_id\": 148,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ac0da3af2c044c0561f9\",\n      \"order\": 36\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318033,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Max Maher\",\n      \"original_name\": \"Max Maher\",\n      \"popularity\": 0.1832,\n      \"profile_path\": null,\n      \"cast_id\": 149,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ac5363774c8264a53a51\",\n      \"order\": 37\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5063292,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Travis Beck\",\n      \"original_name\": \"Travis Beck\",\n      \"popularity\": 0.1687,\n      \"profile_path\": null,\n      \"cast_id\": 61,\n      \"character\": \"Background\",\n      \"credit_id\": \"690ba4c329800cb8214bd2be\",\n      \"order\": 38\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2859118,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Ben Scattone\",\n      \"original_name\": \"Ben Scattone\",\n      \"popularity\": 0.2386,\n      \"profile_path\": null,\n      \"cast_id\": 150,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ac6d3599ca20b6a53997\",\n      \"order\": 39\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318035,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Ian Brown\",\n      \"original_name\": \"Ian Brown\",\n      \"popularity\": 0.0753,\n      \"profile_path\": null,\n      \"cast_id\": 151,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ac9e48d146ebffb1d33a\",\n      \"order\": 40\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6318044,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Chelsey Kaye\",\n      \"original_name\": \"Chelsey Kaye\",\n      \"popularity\": 0.1653,\n      \"profile_path\": null,\n      \"cast_id\": 156,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43adde2cac2efc64829428\",\n      \"order\": 41\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5807917,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Cydney Jenks\",\n      \"original_name\": \"Cydney Jenks\",\n      \"popularity\": 0.0653,\n      \"profile_path\": null,\n      \"cast_id\": 153,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43acfb8235673dced7b2f2\",\n      \"order\": 42\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5494477,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Michael Brockmann\",\n      \"original_name\": \"Mikey Brockmann\",\n      \"popularity\": 0.5308,\n      \"profile_path\": \"/o60zRu8xbBDg1PrOaslgdRQbDev.jpg\",\n      \"cast_id\": 154,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ad29a38253c4d7f65621\",\n      \"order\": 43\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 5022937,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Iyana Fawcett\",\n      \"original_name\": \"Iyana Fawcett\",\n      \"popularity\": 0.2764,\n      \"profile_path\": \"/Rx2hd3uBLa8hJovAZPg0Q5iYeX.jpg\",\n      \"cast_id\": 155,\n      \"character\": \"Background\",\n      \"credit_id\": \"6a43ad42552b791bd0f656a7\",\n      \"order\": 44\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2381985,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Curry Barker\",\n      \"original_name\": \"Curry Barker\",\n      \"popularity\": 4.7102,\n      \"profile_path\": \"/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg\",\n      \"cast_id\": 157,\n      \"character\": \"Customer Service Representative (voice) (uncredited)\",\n      \"credit_id\": \"6a47c1d81a043b2b6b817567\",\n      \"order\": 45\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673241,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Jeff Barker\",\n      \"original_name\": \"Jeff Barker\",\n      \"popularity\": 0.5105,\n      \"profile_path\": \"/ophn8MJHCtpGifBnNa4WsZ6mKLi.jpg\",\n      \"cast_id\": 86,\n      \"character\": \"Trivia Bar Host (uncredited)\",\n      \"credit_id\": \"69701aed540889740b26ef01\",\n      \"order\": 46\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 6684794,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Pablo Cesar Hernandez\",\n      \"original_name\": \"Pablo Cesar Hernandez\",\n      \"popularity\": 0.6001,\n      \"profile_path\": \"/hRc3d3Mdg8iZGMOdzHdSM3C4976.jpg\",\n      \"cast_id\": 166,\n      \"character\": \"Background (uncredited)\",\n      \"credit_id\": \"6aff52f672bfedb0724b223c\",\n      \"order\": 47\n    }\n  ],\n  \"crew\": [\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2381985,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Curry Barker\",\n      \"original_name\": \"Curry Barker\",\n      \"popularity\": 4.7102,\n      \"profile_path\": \"/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg\",\n      \"credit_id\": \"66ce3c9dd8f4fa10a363a57c\",\n      \"department\": \"Directing\",\n      \"job\": \"Director\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2381985,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Curry Barker\",\n      \"original_name\": \"Curry Barker\",\n      \"popularity\": 4.7102,\n      \"profile_path\": \"/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg\",\n      \"credit_id\": \"66ce3ce46f680bc91897d416\",\n      \"department\": \"Writing\",\n      \"job\": \"Writer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 239663,\n      \"known_for_department\": \"Production\",\n      \"name\": \"James Harris\",\n      \"original_name\": \"James Harris\",\n      \"popularity\": 0.9321,\n      \"profile_path\": \"/saC2CiD6PUazSJEeKJODHoI5VWE.jpg\",\n      \"credit_id\": \"66cf3e8ded373c16d0e2f669\",\n      \"department\": \"Production\",\n      \"job\": \"Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2381985,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Curry Barker\",\n      \"original_name\": \"Curry Barker\",\n      \"popularity\": 4.7102,\n      \"profile_path\": \"/A16CxGKlkQYryoxGpxzKj4Wxk83.jpg\",\n      \"credit_id\": \"68add896c6eff2f62ca9acd3\",\n      \"department\": \"Editing\",\n      \"job\": \"Editor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 3418212,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Ruzanna Kegeyan\",\n      \"original_name\": \"Ruzanna Kegeyan\",\n      \"popularity\": 0.1691,\n      \"profile_path\": null,\n      \"credit_id\": \"68add8a8eaf5c82d784499a2\",\n      \"department\": \"Production\",\n      \"job\": \"Executive Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2389445,\n      \"known_for_department\": \"Production\",\n      \"name\": \"David Haring\",\n      \"original_name\": \"David Haring\",\n      \"popularity\": 0.5523,\n      \"profile_path\": null,\n      \"credit_id\": \"68add8c022347146a8782ce1\",\n      \"department\": \"Production\",\n      \"job\": \"Executive Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 3122781,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Leonora Darby\",\n      \"original_name\": \"Leonora Darby\",\n      \"popularity\": 0.5105,\n      \"profile_path\": null,\n      \"credit_id\": \"68add8d6be4dba06111e5913\",\n      \"department\": \"Production\",\n      \"job\": \"Executive Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1428252,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Christian Mercuri\",\n      \"original_name\": \"Christian Mercuri\",\n      \"popularity\": 0.4572,\n      \"profile_path\": \"/vISkC384cFXhjKxPbdAhtSyoBDY.jpg\",\n      \"credit_id\": \"68add8efbe4dba06111e5916\",\n      \"department\": \"Production\",\n      \"job\": \"Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5650840,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Taylor Clemons\",\n      \"original_name\": \"Taylor Clemons\",\n      \"popularity\": 0.499,\n      \"profile_path\": \"/xsYNnTC6YkuuAlTnkJrgfi6enxU.jpg\",\n      \"credit_id\": \"68b8bb56bdb8f736629bb1f7\",\n      \"department\": \"Camera\",\n      \"job\": \"Director of Photography\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2823609,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Cooper Tomlinson\",\n      \"original_name\": \"Cooper Tomlinson\",\n      \"popularity\": 1.9631,\n      \"profile_path\": \"/vBMQbYT1DyWPCUp11dIiqZR9zhd.jpg\",\n      \"credit_id\": \"68b8bb8074df74d86a9bf31c\",\n      \"department\": \"Production\",\n      \"job\": \"Associate Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 5673210,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Haley Nicole Johnson\",\n      \"original_name\": \"Haley Nicole Johnson\",\n      \"popularity\": 0.2511,\n      \"profile_path\": \"/9TnLydfFTIXNZQWt3wvFCRsr8WK.jpg\",\n      \"credit_id\": \"68bb624c5c1e4967ea069aae\",\n      \"department\": \"Production\",\n      \"job\": \"Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 5593214,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Vivian Gray\",\n      \"original_name\": \"Vivian Gray\",\n      \"popularity\": 0.1074,\n      \"profile_path\": \"/xmY1zQJOfIgnsUnVAWK1jp0htKk.jpg\",\n      \"credit_id\": \"68bb628f74c5e036819bfc32\",\n      \"department\": \"Art\",\n      \"job\": \"Production Designer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673219,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Blair James\",\n      \"original_name\": \"Blair James\",\n      \"popularity\": 0.1805,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb62c038ae4bfab51f4947\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Costume Design\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 2178954,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Allie Shehorn\",\n      \"original_name\": \"Allie Shehorn\",\n      \"popularity\": 0.2727,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb62dbbe9f47ef5d946cb9\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Makeup Department Head\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5664978,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Grayson Alamango Shapiro\",\n      \"original_name\": \"Grayson Alamango Shapiro\",\n      \"popularity\": 0.2017,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb62f33881eb5887946d9e\",\n      \"department\": \"Directing\",\n      \"job\": \"First Assistant Director\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673222,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Ricardo Padilla\",\n      \"original_name\": \"Ricardo Padilla\",\n      \"popularity\": 0.1186,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb632304dd0798a50698e2\",\n      \"department\": \"Directing\",\n      \"job\": \"Second Assistant Director\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673224,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Luke Cull\",\n      \"original_name\": \"Luke Cull\",\n      \"popularity\": 0.0562,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb6341840ac1eeea9bbdb8\",\n      \"department\": \"Art\",\n      \"job\": \"Property Master\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673225,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Em Kramer\",\n      \"original_name\": \"Em Kramer\",\n      \"popularity\": 0.092,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb636725f494771c4e589b\",\n      \"department\": \"Art\",\n      \"job\": \"Props\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1442530,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Gonzalo Espinoza\",\n      \"original_name\": \"Gonzalo Espinoza\",\n      \"popularity\": 0.3412,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb638534f75d1e3e98b67f\",\n      \"department\": \"Sound\",\n      \"job\": \"Foley\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1305960,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"David Kitchens\",\n      \"original_name\": \"David Kitchens\",\n      \"popularity\": 0.5421,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb63e07e41965b91946cf2\",\n      \"department\": \"Sound\",\n      \"job\": \"Sound Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673229,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Rock Burwell\",\n      \"original_name\": \"Rock Burwell\",\n      \"popularity\": 0.4984,\n      \"profile_path\": \"/wsI9xXhcKtZu5dRxR2inAPZh9CQ.jpg\",\n      \"credit_id\": \"68bb64259f524398508ce66c\",\n      \"department\": \"Sound\",\n      \"job\": \"Original Music Composer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1305961,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Ben Zarai\",\n      \"original_name\": \"Ben Zarai\",\n      \"popularity\": 0.2833,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb647a7618bd35c11bbe33\",\n      \"department\": \"Sound\",\n      \"job\": \"Sound Re-Recording Mixer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 1491958,\n      \"known_for_department\": \"Crew\",\n      \"name\": \"Jen Albert\",\n      \"original_name\": \"Jen Albert\",\n      \"popularity\": 0.1876,\n      \"profile_path\": \"/aPo3i3TGtdGlKvSlActWURFNE1O.jpg\",\n      \"credit_id\": \"68bb649725f494771c4e58a6\",\n      \"department\": \"Crew\",\n      \"job\": \"Stunt Coordinator\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 4653190,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Riley Barker\",\n      \"original_name\": \"Riley Barker\",\n      \"popularity\": 0.2669,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb64b3538501451b4e5748\",\n      \"department\": \"Camera\",\n      \"job\": \"Second Assistant Camera\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673231,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Bicher Barmada\",\n      \"original_name\": \"Bicher Barmada\",\n      \"popularity\": 0.1079,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb64c4bf527c93a54e583e\",\n      \"department\": \"Lighting\",\n      \"job\": \"Best Boy Electric\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5096737,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Steven Escoboza\",\n      \"original_name\": \"Steven Escoboza\",\n      \"popularity\": 0.081,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb64db21a023df8a9bff38\",\n      \"department\": \"Camera\",\n      \"job\": \"Key Grip\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673234,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Richard Garcia\",\n      \"original_name\": \"Richard Garcia\",\n      \"popularity\": 0.0569,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb64f298c17ea86d0695a0\",\n      \"department\": \"Camera\",\n      \"job\": \"Grip\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5673235,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Amir Ghani\",\n      \"original_name\": \"Amir Ghani\",\n      \"popularity\": 0.107,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb650425f494771c4e58bc\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3657824,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Christopher Oh\",\n      \"original_name\": \"Christopher Oh\",\n      \"popularity\": 0.146,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb655ade6563fdec8ce692\",\n      \"department\": \"Lighting\",\n      \"job\": \"Gaffer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4354734,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Casey Schoch\",\n      \"original_name\": \"Casey Schoch\",\n      \"popularity\": 0.1298,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb656fb2545dab0a1bbdd1\",\n      \"department\": \"Camera\",\n      \"job\": \"First Assistant Camera\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673241,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Jeff Barker\",\n      \"original_name\": \"Jeff Barker\",\n      \"popularity\": 0.5105,\n      \"profile_path\": \"/ophn8MJHCtpGifBnNa4WsZ6mKLi.jpg\",\n      \"credit_id\": \"68bb65bf577236088a1bbd74\",\n      \"department\": \"Writing\",\n      \"job\": \"Script Consultant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 1721228,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Kennedy Del Toro\",\n      \"original_name\": \"Kennedy Del Toro\",\n      \"popularity\": 0.2061,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb65d1857b91a4c18ce6aa\",\n      \"department\": \"Directing\",\n      \"job\": \"Script Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2462962,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Brennan Zhou\",\n      \"original_name\": \"Brennan Zhou\",\n      \"popularity\": 0.1113,\n      \"profile_path\": null,\n      \"credit_id\": \"68bb65e89dbd8458a28ceae2\",\n      \"department\": \"Production\",\n      \"job\": \"Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673241,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Jeff Barker\",\n      \"original_name\": \"Jeff Barker\",\n      \"popularity\": 0.5105,\n      \"profile_path\": \"/ophn8MJHCtpGifBnNa4WsZ6mKLi.jpg\",\n      \"credit_id\": \"68bb664b60c9900124946b9b\",\n      \"department\": \"Crew\",\n      \"job\": \"Thanks\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 3889803,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Emilio Flores\",\n      \"original_name\": \"Emilio Flores\",\n      \"popularity\": 0.2522,\n      \"profile_path\": null,\n      \"credit_id\": \"68d368a9623509586f719a10\",\n      \"department\": \"Production\",\n      \"job\": \"Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2055980,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Manny Liotta\",\n      \"original_name\": \"Manny Liotta\",\n      \"popularity\": 0.607,\n      \"profile_path\": \"/sMOebSAJzglALejW2rNuPI0ii5r.jpg\",\n      \"credit_id\": \"68e8822388423261d830c0a3\",\n      \"department\": \"Camera\",\n      \"job\": \"BTS Photographer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5807888,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Arnav Shah\",\n      \"original_name\": \"Arnav Shah\",\n      \"popularity\": 0.1786,\n      \"profile_path\": null,\n      \"credit_id\": \"6911ac7edc7b73f47c31b4ad\",\n      \"department\": \"Directing\",\n      \"job\": \"Second Assistant Director\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4522362,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Alyssa Holbrook\",\n      \"original_name\": \"Alyssa Holbrook\",\n      \"popularity\": 0.0915,\n      \"profile_path\": null,\n      \"credit_id\": \"6911adb7c06532554ed25cb3\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Assistant Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4522362,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Alyssa Holbrook\",\n      \"original_name\": \"Alyssa Holbrook\",\n      \"popularity\": 0.0915,\n      \"profile_path\": null,\n      \"credit_id\": \"6911add37be3c0786ace8cf7\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2090768,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Manny Shih\",\n      \"original_name\": \"Manny Shih\",\n      \"popularity\": 0.3309,\n      \"profile_path\": null,\n      \"credit_id\": \"6911ae2b64907fabe331b62a\",\n      \"department\": \"Sound\",\n      \"job\": \"Boom Operator\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5807890,\n      \"known_for_department\": \"Visual Effects\",\n      \"name\": \"Drew Lewis Guerra\",\n      \"original_name\": \"Drew Lewis Guerra\",\n      \"popularity\": 0.0895,\n      \"profile_path\": null,\n      \"credit_id\": \"6911ae7764907fabe331b634\",\n      \"department\": \"Visual Effects\",\n      \"job\": \"Visual Effects Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4283499,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Christian Chico\",\n      \"original_name\": \"Christian Chico\",\n      \"popularity\": 0.3002,\n      \"profile_path\": null,\n      \"credit_id\": \"6911aed6595b54d1ff31b62b\",\n      \"department\": \"Camera\",\n      \"job\": \"Grip\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5174240,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Michael Maske\",\n      \"original_name\": \"Michael Maske\",\n      \"popularity\": 0.3417,\n      \"profile_path\": null,\n      \"credit_id\": \"6911af2e9f53be2e004c8328\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2836279,\n      \"known_for_department\": \"Crew\",\n      \"name\": \"Andrew Nibbi\",\n      \"original_name\": \"Andrew Nibbi\",\n      \"popularity\": 0.2955,\n      \"profile_path\": null,\n      \"credit_id\": \"6911af62b71c88ee06d25baa\",\n      \"department\": \"Camera\",\n      \"job\": \"Digital Imaging Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5807901,\n      \"known_for_department\": \"Editing\",\n      \"name\": \"Leo Glam\",\n      \"original_name\": \"Leo Glam\",\n      \"popularity\": 0.0312,\n      \"profile_path\": null,\n      \"credit_id\": \"6911afc90d1d06c2f031b327\",\n      \"department\": \"Editing\",\n      \"job\": \"Assistant Editor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4264410,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Dom Lampasona\",\n      \"original_name\": \"Dom Lampasona\",\n      \"popularity\": 0.2186,\n      \"profile_path\": null,\n      \"credit_id\": \"6911afdbdc7b73f47c31b4b2\",\n      \"department\": \"Production\",\n      \"job\": \"Finishing Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5063292,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Travis Beck\",\n      \"original_name\": \"Travis Beck\",\n      \"popularity\": 0.1687,\n      \"profile_path\": null,\n      \"credit_id\": \"6911b00b583f19f6ae9ac37a\",\n      \"department\": \"Production\",\n      \"job\": \"Location Scout\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1841574,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Phil Canning\",\n      \"original_name\": \"Phil Canning\",\n      \"popularity\": 0.3814,\n      \"profile_path\": null,\n      \"credit_id\": \"6911b0352075737f024c8442\",\n      \"department\": \"Sound\",\n      \"job\": \"Music Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2026962,\n      \"known_for_department\": \"Editing\",\n      \"name\": \"Jake White\",\n      \"original_name\": \"Jake White\",\n      \"popularity\": 0.2579,\n      \"profile_path\": null,\n      \"credit_id\": \"6911b08a1416e111b6ce8e1b\",\n      \"department\": \"Editing\",\n      \"job\": \"Colorist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5807917,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Cydney Jenks\",\n      \"original_name\": \"Cydney Jenks\",\n      \"popularity\": 0.0653,\n      \"profile_path\": null,\n      \"credit_id\": \"6911b0f99f53be2e004c8334\",\n      \"department\": \"Production\",\n      \"job\": \"Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 1055439,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Melanie Miller\",\n      \"original_name\": \"Melanie Miller\",\n      \"popularity\": 0.4969,\n      \"profile_path\": null,\n      \"credit_id\": \"6911b15bea3b47df3c4c828b\",\n      \"department\": \"Crew\",\n      \"job\": \"Thanks\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 84348,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Jason Blum\",\n      \"original_name\": \"Jason Blum\",\n      \"popularity\": 1.458,\n      \"profile_path\": \"/oOsdVzSXyj1L1mKN3d2QcF01hkc.jpg\",\n      \"credit_id\": \"692f3109543db28f676e2f60\",\n      \"department\": \"Production\",\n      \"job\": \"Executive Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1575766,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Mark Lane\",\n      \"original_name\": \"Mark Lane\",\n      \"popularity\": 0.5267,\n      \"profile_path\": null,\n      \"credit_id\": \"6930002a6659c81957c95fb6\",\n      \"department\": \"Production\",\n      \"job\": \"Executive Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 4359874,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Cori Kim\",\n      \"original_name\": \"Cori Kim\",\n      \"popularity\": 0.0811,\n      \"profile_path\": null,\n      \"credit_id\": \"693000d18f19749f8d76dc32\",\n      \"department\": \"Production\",\n      \"job\": \"Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5317767,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Aaron Folbe\",\n      \"original_name\": \"Aaron Folbe\",\n      \"popularity\": 0.2479,\n      \"profile_path\": \"/ph5TOFT4lrUISAu6t9Ti9lK1wb9.jpg\",\n      \"credit_id\": \"69300303b43a6eae5e1727c0\",\n      \"department\": \"Crew\",\n      \"job\": \"Thanks\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 2439145,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Skyler Zurn\",\n      \"original_name\": \"Skyler Zurn\",\n      \"popularity\": 0.3279,\n      \"profile_path\": null,\n      \"credit_id\": \"6980f73b7ff8082ecb4c91da\",\n      \"department\": \"Production\",\n      \"job\": \"Casting\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2750352,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Roman Viaris-de-Lesegno\",\n      \"original_name\": \"Roman Viaris-de-Lesegno\",\n      \"popularity\": 0.4407,\n      \"profile_path\": null,\n      \"credit_id\": \"69b682669f0429a64821d3af\",\n      \"department\": \"Production\",\n      \"job\": \"Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1706970,\n      \"known_for_department\": \"Production\",\n      \"name\": \"David Scharf\",\n      \"original_name\": \"David Scharf\",\n      \"popularity\": 0.3083,\n      \"profile_path\": null,\n      \"credit_id\": \"69b68325a1f93b63c621d45b\",\n      \"department\": \"Production\",\n      \"job\": \"Post Production Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4804418,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Abel Ryan\",\n      \"original_name\": \"Abel Ryan\",\n      \"popularity\": 0.0724,\n      \"profile_path\": null,\n      \"credit_id\": \"69b6835eeae7fed4655c9bfd\",\n      \"department\": \"Art\",\n      \"job\": \"Assistant Art Director\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 5313081,\n      \"known_for_department\": \"Visual Effects\",\n      \"name\": \"Peter Timberlake\",\n      \"original_name\": \"Peter Timberlake\",\n      \"popularity\": 0.0739,\n      \"profile_path\": null,\n      \"credit_id\": \"69b683e344b4ac5f305a6c5f\",\n      \"department\": \"Visual Effects\",\n      \"job\": \"Visual Effects Supervisor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 6072812,\n      \"known_for_department\": \"Crew\",\n      \"name\": \"Rick Lowe\",\n      \"original_name\": \"Rick Lowe\",\n      \"popularity\": 0.0517,\n      \"profile_path\": null,\n      \"credit_id\": \"69b685b0aafd15e03595f391\",\n      \"department\": \"Crew\",\n      \"job\": \"Medical Consultant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 5673210,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Haley Nicole Johnson\",\n      \"original_name\": \"Haley Nicole Johnson\",\n      \"popularity\": 0.2511,\n      \"profile_path\": \"/9TnLydfFTIXNZQWt3wvFCRsr8WK.jpg\",\n      \"credit_id\": \"69d979c5cb476f824c1d8c86\",\n      \"department\": \"Production\",\n      \"job\": \"Line Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 4653190,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Riley Barker\",\n      \"original_name\": \"Riley Barker\",\n      \"popularity\": 0.2669,\n      \"profile_path\": null,\n      \"credit_id\": \"69d979ed0b35bdec2a02679d\",\n      \"department\": \"Camera\",\n      \"job\": \"Camera Operator\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3119648,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Kaitlyn Scardino\",\n      \"original_name\": \"Kaitlyn Scardino\",\n      \"popularity\": 0.1079,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a1331ad1491d5b64522\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3119645,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Dominik Czaczyk\",\n      \"original_name\": \"Dominik Czaczyk\",\n      \"popularity\": 0.0808,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a28524dadd12db6456b\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133214,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Tom Cosway\",\n      \"original_name\": \"Tom Cosway\",\n      \"popularity\": 0.0404,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a468ce4c191fb70997d\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2647246,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Cody William Smith\",\n      \"original_name\": \"Cody William Smith\",\n      \"popularity\": 0.1152,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a4d2e474c9db2b646ff\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4288947,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Evan Aurelio\",\n      \"original_name\": \"Evan Aurelio\",\n      \"popularity\": 0.4416,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a57b749b0869370996d\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2004190,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Gustavo Perez\",\n      \"original_name\": \"Gustavo Perez\",\n      \"popularity\": 0.1648,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a6d284f092363709b89\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3259747,\n      \"known_for_department\": \"Camera\",\n      \"name\": \"Jake Glaviano\",\n      \"original_name\": \"Jake Glaviano\",\n      \"popularity\": 0.0856,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a80284f092363709b98\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4734254,\n      \"known_for_department\": \"Lighting\",\n      \"name\": \"Ethan Ortiz\",\n      \"original_name\": \"Ethan Ortiz\",\n      \"popularity\": 0.0554,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a87b749b0869370997a\",\n      \"department\": \"Lighting\",\n      \"job\": \"Lighting Technician\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 2843762,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Y.J. Gold\",\n      \"original_name\": \"Y.J. Gold\",\n      \"popularity\": 0.1387,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97a9b1e06ef73739b74fb\",\n      \"department\": \"Sound\",\n      \"job\": \"Production Sound Mixer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133216,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Dario Ramos\",\n      \"original_name\": \"Dario Ramos\",\n      \"popularity\": 0.0367,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97ac1132842759537236a\",\n      \"department\": \"Art\",\n      \"job\": \"Set Dresser\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133217,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Seth Morgan\",\n      \"original_name\": \"Seth Morgan\",\n      \"popularity\": 0.1357,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97acfe8e17853d1357a0a\",\n      \"department\": \"Art\",\n      \"job\": \"Set Dresser\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 4359874,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Cori Kim\",\n      \"original_name\": \"Cori Kim\",\n      \"popularity\": 0.0811,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97add1c754963c41d8e73\",\n      \"department\": \"Art\",\n      \"job\": \"Set Dresser\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 2178954,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Allie Shehorn\",\n      \"original_name\": \"Allie Shehorn\",\n      \"popularity\": 0.2727,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97b0d31ad1491d5b64530\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Hair Department Head\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133218,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Maxence Fleuret\",\n      \"original_name\": \"Maxence Fleuret\",\n      \"popularity\": 0.0254,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97b43023d85ef129b7445\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2932327,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Kaitlin Lyerly\",\n      \"original_name\": \"Kaitlin Lyerly\",\n      \"popularity\": 0.1121,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97b4e90035d13241d8bb2\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133219,\n      \"known_for_department\": \"Visual Effects\",\n      \"name\": \"Arun Khamu\",\n      \"original_name\": \"Arun Khamu\",\n      \"popularity\": 0.1225,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97b737c86cebefa70996e\",\n      \"department\": \"Visual Effects\",\n      \"job\": \"Visual Effects Producer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1305961,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Ben Zarai\",\n      \"original_name\": \"Ben Zarai\",\n      \"popularity\": 0.2833,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97b8e023d85ef129b7456\",\n      \"department\": \"Sound\",\n      \"job\": \"Supervising Sound Editor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1305960,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"David Kitchens\",\n      \"original_name\": \"David Kitchens\",\n      \"popularity\": 0.5421,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97ba82b1dadc8d5d92482\",\n      \"department\": \"Sound\",\n      \"job\": \"Foley\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1034515,\n      \"known_for_department\": \"Sound\",\n      \"name\": \"Jeffery Alan Jones\",\n      \"original_name\": \"Jeffery Alan Jones\",\n      \"popularity\": 0.1806,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97bbe2b1dadc8d5d92487\",\n      \"department\": \"Sound\",\n      \"job\": \"ADR Mixer\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6133221,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Zoie Miller\",\n      \"original_name\": \"Zoie Miller\",\n      \"popularity\": 0.1647,\n      \"profile_path\": null,\n      \"credit_id\": \"69d97bd94e434c7c1337238e\",\n      \"department\": \"Production\",\n      \"job\": \"Finance\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6237166,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Maria Ruiz\",\n      \"original_name\": \"Maria Ruiz\",\n      \"popularity\": 0.0641,\n      \"profile_path\": null,\n      \"credit_id\": \"6a1360c7575cacbaa26e939b\",\n      \"department\": \"Art\",\n      \"job\": \"Lead Set Dresser\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4316746,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Rene Rey Romero\",\n      \"original_name\": \"Rene Rey Romero\",\n      \"popularity\": 0.039,\n      \"profile_path\": null,\n      \"credit_id\": \"6a1360e040ddb43b0e6e9350\",\n      \"department\": \"Art\",\n      \"job\": \"Carpenter\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6237169,\n      \"known_for_department\": \"Crew\",\n      \"name\": \"Mauro Pinedo\",\n      \"original_name\": \"Mauro Pinedo\",\n      \"popularity\": 0.0776,\n      \"profile_path\": null,\n      \"credit_id\": \"6a13612693c1d2b37702d1c4\",\n      \"department\": \"Visual Effects\",\n      \"job\": \"Compositor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6237171,\n      \"known_for_department\": \"Editing\",\n      \"name\": \"Ethan Gulliford\",\n      \"original_name\": \"Ethan Gulliford\",\n      \"popularity\": 0.0397,\n      \"profile_path\": null,\n      \"credit_id\": \"6a136156e3f612e14a6e947f\",\n      \"department\": \"Editing\",\n      \"job\": \"Assistant Editor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3934678,\n      \"known_for_department\": \"Editing\",\n      \"name\": \"Romain Vaunois\",\n      \"original_name\": \"Romain Vaunois\",\n      \"popularity\": 0.1986,\n      \"profile_path\": null,\n      \"credit_id\": \"6a1361647188312232bf4cc5\",\n      \"department\": \"Editing\",\n      \"job\": \"Assistant Editor\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 5673241,\n      \"known_for_department\": \"Writing\",\n      \"name\": \"Jeff Barker\",\n      \"original_name\": \"Jeff Barker\",\n      \"popularity\": 0.5105,\n      \"profile_path\": \"/ophn8MJHCtpGifBnNa4WsZ6mKLi.jpg\",\n      \"credit_id\": \"6a169d65276f78d47f27add2\",\n      \"department\": \"Production\",\n      \"job\": \"Key Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 6242984,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Maddi Hulburt\",\n      \"original_name\": \"Maddi Hulburt\",\n      \"popularity\": 0.0981,\n      \"profile_path\": null,\n      \"credit_id\": \"6a169fb6f719769a5c90f72c\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Costume Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 6242989,\n      \"known_for_department\": \"Production\",\n      \"name\": \"Mai Chi Nguyen\",\n      \"original_name\": \"Mai Chi Nguyen\",\n      \"popularity\": 0.1119,\n      \"profile_path\": null,\n      \"credit_id\": \"6a16a036ab1d2c74e127adf8\",\n      \"department\": \"Production\",\n      \"job\": \"Additional Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 2349556,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Kate Oja\",\n      \"original_name\": \"Kate Oja\",\n      \"popularity\": 0.1851,\n      \"profile_path\": \"/4cGr1aWS3BgvEdL9CI1rrLsdUoG.jpg\",\n      \"credit_id\": \"6a5b5bfce7745f62bcf9739e\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Key Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4036409,\n      \"known_for_department\": \"Costume & Make-Up\",\n      \"name\": \"Ingrid Weeks\",\n      \"original_name\": \"Ingrid Weeks\",\n      \"popularity\": 0.0985,\n      \"profile_path\": null,\n      \"credit_id\": \"6a5b5ca921d0ef4c3bdd3c78\",\n      \"department\": \"Costume & Make-Up\",\n      \"job\": \"Makeup Artist\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 4651712,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Reilly Burton\",\n      \"original_name\": \"Reilly Burton\",\n      \"popularity\": 0.2927,\n      \"profile_path\": \"/dACcyxG593fnqlyiXOz2MBDkFvA.jpg\",\n      \"credit_id\": \"6a83d91f6b6a7b7651b09f3b\",\n      \"department\": \"Production\",\n      \"job\": \"Additional Production Assistant\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 1,\n      \"id\": 6451215,\n      \"known_for_department\": \"Art\",\n      \"name\": \"Sally Choi\",\n      \"original_name\": \"Sally Choi\",\n      \"popularity\": 0.0743,\n      \"profile_path\": null,\n      \"credit_id\": \"6a9763a56e406d042ebea811\",\n      \"department\": \"Art\",\n      \"job\": \"Art Direction\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 2,\n      \"id\": 1099744,\n      \"known_for_department\": \"Acting\",\n      \"name\": \"Kristos Andrews\",\n      \"original_name\": \"Kristos Andrews\",\n      \"popularity\": 0.7568,\n      \"profile_path\": \"/3bIltyyNXNPKqHW9fNoQG1Pmvwr.jpg\",\n      \"credit_id\": \"6a9763d9578fdf74cb6bb403\",\n      \"department\": \"Crew\",\n      \"job\": \"Thanks\"\n    },\n    {\n      \"adult\": false,\n      \"gender\": 0,\n      \"id\": 3985464,\n      \"known_for_department\": \"Directing\",\n      \"name\": \"Emerson Basco\",\n      \"original_name\": \"Emerson Basco\",\n      \"popularity\": 0.2837,\n      \"profile_path\": null,\n      \"credit_id\": \"6aa9ad07a05c5ecef8cfdde2\",\n      \"department\": \"Art\",\n      \"job\": \"Art Direction\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "search popular",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/movie/popular?language=en- US&page=1",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "movie",
+            "popular"
+          ],
+          "query": [
+            {
+              "key": "language",
+              "value": "en- US"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "search popular",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/movie/popular?language=enUS&page=1",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "movie",
+                "popular"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "enUS"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "content-length",
+              "value": "5305"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:17:04 GMT"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "MISS"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"a85a223b7d2f0730ce239ba43251496c5f2a304a867e3c26e9bd899904c40c08\""
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=8221"
+            },
+            {
+              "key": "x-memc",
+              "value": "HIT"
+            },
+            {
+              "key": "x-memc-key",
+              "value": "2e6c2a05f61e85c93a21f5f7cfad1232"
+            },
+            {
+              "key": "x-memc-age",
+              "value": "14482"
+            },
+            {
+              "key": "x-memc-expires",
+              "value": "8221"
+            },
+            {
+              "key": "x-az",
+              "value": "us-east-1b"
+            },
+            {
+              "key": "x-task-id",
+              "value": "9bc32744820e46bfb040cd52aede419c"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "vary",
+              "value": "accept-encoding, Origin"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "e5fMarKMmj3SurvgJ8mG7DPO8_quo6lNR5lRJ3dLo14ouwdfmnfV9Q=="
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"page\": 1,\n  \"results\": [\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 1003596,\n      \"title\": \"Avengers: Doomsday\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Avengers: Doomsday\",\n      \"overview\": \"Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\",\n      \"popularity\": 922.7018,\n      \"poster_path\": \"/hMotqODyfCeyKCgZSrjAskZ10zt.jpg\",\n      \"release_date\": \"2026-12-16\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.5,\n      \"vote_count\": 1688\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg\",\n      \"genre_ids\": [\n        35,\n        53,\n        80\n      ],\n      \"id\": 1620334,\n      \"title\": \"Revenge\",\n      \"original_language\": \"pl\",\n      \"original_title\": \"Zemsta\",\n      \"overview\": \"When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.\",\n      \"popularity\": 345.9082,\n      \"poster_path\": \"/gZr9x7N980CwcOrTYyY90Y8vokf.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 5.4,\n      \"vote_count\": 18\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg\",\n      \"genre_ids\": [\n        878,\n        18,\n        28\n      ],\n      \"id\": 1170608,\n      \"title\": \"Dune: Part Three\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune: Part Three\",\n      \"overview\": \"Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.\",\n      \"popularity\": 299.4774,\n      \"poster_path\": \"/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg\",\n      \"release_date\": \"2026-12-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.403,\n      \"vote_count\": 1037\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 1300968,\n      \"title\": \"The Hunger Games: Sunrise on the Reaping\",\n      \"original_language\": \"en\",\n      \"original_title\": \"The Hunger Games: Sunrise on the Reaping\",\n      \"overview\": \"24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.\",\n      \"popularity\": 265.5556,\n      \"poster_path\": \"/5ffVOGY3x3Sn3jovzvycJeizpks.jpg\",\n      \"release_date\": \"2026-11-18\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.572,\n      \"vote_count\": 964\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 969681,\n      \"title\": \"Spider-Man: Brand New Day\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Spider-Man: Brand New Day\",\n      \"overview\": \"Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\",\n      \"popularity\": 254.0426,\n      \"poster_path\": \"/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg\",\n      \"release_date\": \"2026-07-29\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.393,\n      \"vote_count\": 7994\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg\",\n      \"genre_ids\": [\n        35,\n        80\n      ],\n      \"id\": 1457866,\n      \"title\": \"THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH\",\n      \"original_language\": \"en\",\n      \"original_title\": \"THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH\",\n      \"overview\": \"Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.\",\n      \"popularity\": 232.0608,\n      \"poster_path\": \"/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg\",\n      \"release_date\": \"2026-11-24\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.261,\n      \"vote_count\": 523\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/a8xudyesPoFALJ7l56MY27MJivu.jpg\",\n      \"genre_ids\": [\n        12,\n        35,\n        14,\n        28\n      ],\n      \"id\": 1260649,\n      \"title\": \"Jumanji: Open World\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Jumanji: Open World\",\n      \"overview\": \"Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.\",\n      \"popularity\": 215.5402,\n      \"poster_path\": \"/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.919,\n      \"vote_count\": 135\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/tInyP783MTHruydmJMSo7mfag1U.jpg\",\n      \"genre_ids\": [\n        28,\n        53\n      ],\n      \"id\": 1145110,\n      \"title\": \"King\",\n      \"original_language\": \"hi\",\n      \"original_title\": \"किंग\",\n      \"overview\": \"A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.\",\n      \"popularity\": 200.0764,\n      \"poster_path\": \"/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 5.7,\n      \"vote_count\": 21\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/3yBbNsYEvhpC5IFTOie4muljvsI.jpg\",\n      \"genre_ids\": [\n        28,\n        53\n      ],\n      \"id\": 1562642,\n      \"title\": \"Ghost Soldier\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ghost Soldier\",\n      \"overview\": \"Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.\",\n      \"popularity\": 195.9293,\n      \"poster_path\": \"/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg\",\n      \"release_date\": \"2026-11-04\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.547,\n      \"vote_count\": 201\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg\",\n      \"genre_ids\": [\n        12,\n        28,\n        14\n      ],\n      \"id\": 1368337,\n      \"title\": \"The Odyssey\",\n      \"original_language\": \"en\",\n      \"original_title\": \"The Odyssey\",\n      \"overview\": \"Odysseus, the legendary King of Ithaca, embarks on a long and perilous journey home following the Trojan War. Throughout his voyage, he is forced to confront the whims of gods, mythological monsters, and trials that stretch both his cunning and his humanity to the breaking point.\",\n      \"popularity\": 166.1583,\n      \"poster_path\": \"/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg\",\n      \"release_date\": \"2026-07-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.046,\n      \"vote_count\": 6456\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg\",\n      \"genre_ids\": [\n        14,\n        35\n      ],\n      \"id\": 1567605,\n      \"title\": \"Ebenezer\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ebenezer\",\n      \"overview\": \"An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.\",\n      \"popularity\": 165.058,\n      \"poster_path\": \"/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg\",\n      \"release_date\": \"2026-11-11\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.49,\n      \"vote_count\": 469\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/ih2xVgeMS8R5WUetYE8Mr9hVTlB.jpg\",\n      \"genre_ids\": [\n        35,\n        10751\n      ],\n      \"id\": 771,\n      \"title\": \"Home Alone\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Home Alone\",\n      \"overview\": \"Eight-year-old Kevin McCallister makes the most of the situation after his family unwittingly leaves him behind when they go on Christmas vacation. When thieves try to break into his home, he puts up a fight like no other.\",\n      \"popularity\": 161.4307,\n      \"poster_path\": \"/onTSipZ8R3bliBdKfPtsDuHTdlL.jpg\",\n      \"release_date\": \"1990-11-16\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.493,\n      \"vote_count\": 13556\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg\",\n      \"genre_ids\": [\n        878,\n        12\n      ],\n      \"id\": 693134,\n      \"title\": \"Dune: Part Two\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune: Part Two\",\n      \"overview\": \"Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.\",\n      \"popularity\": 147.505,\n      \"poster_path\": \"/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg\",\n      \"release_date\": \"2024-02-27\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.146,\n      \"vote_count\": 9560\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg\",\n      \"genre_ids\": [\n        35,\n        18\n      ],\n      \"id\": 1248832,\n      \"title\": \"Digger\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Digger\",\n      \"overview\": \"The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.\",\n      \"popularity\": 145.1696,\n      \"poster_path\": \"/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg\",\n      \"release_date\": \"2026-09-28\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.392,\n      \"vote_count\": 678\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/hziiv14OpD73u9gAak4XDDfBKa2.jpg\",\n      \"genre_ids\": [\n        12,\n        14\n      ],\n      \"id\": 671,\n      \"title\": \"Harry Potter and the Philosopher's Stone\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Harry Potter and the Philosopher's Stone\",\n      \"overview\": \"Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.\",\n      \"popularity\": 144.5277,\n      \"poster_path\": \"/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg\",\n      \"release_date\": \"2001-11-16\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.902,\n      \"vote_count\": 30968\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg\",\n      \"genre_ids\": [\n        9648,\n        53,\n        80\n      ],\n      \"id\": 1623160,\n      \"title\": \"Proxies\",\n      \"original_language\": \"es\",\n      \"original_title\": \"En nombre de otro\",\n      \"overview\": \"A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.\",\n      \"popularity\": 144.2538,\n      \"poster_path\": \"/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg\",\n      \"release_date\": \"2026-12-11\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.781,\n      \"vote_count\": 477\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/1FJ1T657TcQFqavlf4blZayajOr.jpg\",\n      \"genre_ids\": [\n        27\n      ],\n      \"id\": 1421903,\n      \"title\": \"Werwulf\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Werwulf\",\n      \"overview\": \"In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.\",\n      \"popularity\": 130.1895,\n      \"poster_path\": \"/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg\",\n      \"release_date\": \"2026-12-24\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.7,\n      \"vote_count\": 53\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/16Ofd22lSAlOxnKPffIuJiUrBm.jpg\",\n      \"genre_ids\": [\n        16,\n        878,\n        80,\n        9648\n      ],\n      \"id\": 940009,\n      \"title\": \"Ray Gunn\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ray Gunn\",\n      \"overview\": \"In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.\",\n      \"popularity\": 129.195,\n      \"poster_path\": \"/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg\",\n      \"release_date\": \"2026-12-02\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.858,\n      \"vote_count\": 544\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg\",\n      \"genre_ids\": [\n        878,\n        12\n      ],\n      \"id\": 438631,\n      \"title\": \"Dune\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune\",\n      \"overview\": \"Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.\",\n      \"popularity\": 112.8489,\n      \"poster_path\": \"/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg\",\n      \"release_date\": \"2021-09-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.788,\n      \"vote_count\": 16551\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/iZLqwEwUViJdSkGVjePGhxYzbDb.jpg\",\n      \"genre_ids\": [\n        878,\n        53\n      ],\n      \"id\": 755898,\n      \"title\": \"War of the Worlds\",\n      \"original_language\": \"en\",\n      \"original_title\": \"War of the Worlds\",\n      \"overview\": \"Will Radford is a top analyst for Homeland Security who tracks potential threats through a mass surveillance program, until one day an attack by an unknown entity leads him to question whether the government is hiding something from him... and from the rest of the world.\",\n      \"popularity\": 109.5337,\n      \"poster_path\": \"/yvirUYrva23IudARHn3mMGVxWqM.jpg\",\n      \"release_date\": \"2025-07-29\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 4.02,\n      \"vote_count\": 1270\n    }\n  ],\n  \"total_pages\": 1001,\n  \"total_results\": 20001\n}"
+        }
+      ]
+    },
+    {
+      "name": "search tv show by id",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/tv/{{tv_show_id}}",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "tv",
+            "{{tv_show_id}}"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "search tv show by id",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/tv/{{tv_show_id}}",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "tv",
+                "{{tv_show_id}}"
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:18:05 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"5212d92ddfda47180f6e671f4b3b39f14416434ea34f92ee2a778276b4209df4\""
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=19121"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "BOW3nEz1iMD5ud-9-icHgrIbng6F4mrwQ2rCqrYuKJo6-VVdV3X8pg=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"adult\": false,\n  \"backdrop_path\": \"/vk7AdYfhmCuWsRrTPMg7Yif8AAt.jpg\",\n  \"created_by\": [\n    {\n      \"id\": 53240,\n      \"credit_id\": \"66744ba77209497916d8c959\",\n      \"name\": \"Riz Ahmed\",\n      \"original_name\": \"Riz Ahmed\",\n      \"gender\": 2,\n      \"profile_path\": \"/iA0Nstny5ZUeYQ5dkKS1bonDuyj.jpg\"\n    }\n  ],\n  \"episode_run_time\": [],\n  \"first_air_date\": \"2026-03-25\",\n  \"genres\": [\n    {\n      \"id\": 18,\n      \"name\": \"Drama\"\n    },\n    {\n      \"id\": 35,\n      \"name\": \"Comedy\"\n    },\n    {\n      \"id\": 10765,\n      \"name\": \"Sci-Fi & Fantasy\"\n    }\n  ],\n  \"homepage\": \"https://www.amazon.com/dp/B0GKRMJ172\",\n  \"id\": 257519,\n  \"in_production\": false,\n  \"languages\": [\n    \"en\",\n    \"ur\"\n  ],\n  \"last_air_date\": \"2026-03-25\",\n  \"last_episode_to_air\": {\n    \"id\": 6875350,\n    \"name\": \"THE SUBTLE ONE\",\n    \"overview\": \"What's in a name? The clock is ticking as the big audition draws near, and Shah scrambles to find his family, and himself.\",\n    \"vote_average\": 5,\n    \"vote_count\": 7,\n    \"air_date\": \"2026-03-25\",\n    \"episode_number\": 6,\n    \"episode_type\": \"finale\",\n    \"production_code\": \"QTLF106\",\n    \"runtime\": 25,\n    \"season_number\": 1,\n    \"show_id\": 257519,\n    \"still_path\": \"/3fc3m2rr0CrWAvVIYKhbrHTW1co.jpg\"\n  },\n  \"name\": \"Bait\",\n  \"next_episode_to_air\": null,\n  \"networks\": [\n    {\n      \"id\": 1024,\n      \"logo_path\": \"/w7HfLNm9CWwRmAMU58udl2L7We7.png\",\n      \"name\": \"Prime Video\",\n      \"origin_country\": \"\"\n    }\n  ],\n  \"number_of_episodes\": 6,\n  \"number_of_seasons\": 1,\n  \"origin_country\": [\n    \"US\"\n  ],\n  \"original_language\": \"en\",\n  \"original_name\": \"Bait\",\n  \"overview\": \"Shah Latif is a struggling actor on the cusp of landing the role of a lifetime, only to find himself thrust into a full blown existential crisis and trippy conspiracy thriller all at the same time.\",\n  \"popularity\": 7.6735,\n  \"poster_path\": \"/gX9zWmUnrjCZEPpultvvFtSUb93.jpg\",\n  \"production_companies\": [\n    {\n      \"id\": 149331,\n      \"logo_path\": \"/bNQ61EvZO1HWvAQKqzVqCqXNqkr.png\",\n      \"name\": \"Left Handed Films\",\n      \"origin_country\": \"GB\"\n    },\n    {\n      \"id\": 210099,\n      \"logo_path\": \"/g5oRCNCi8kNVb8gEoSoIcqkhjmR.png\",\n      \"name\": \"Amazon MGM Studios\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 24021,\n      \"logo_path\": \"/urq2p5ColCf657b5nOmBpBOrjyv.png\",\n      \"name\": \"Jax Media\",\n      \"origin_country\": \"US\"\n    },\n    {\n      \"id\": 115891,\n      \"logo_path\": null,\n      \"name\": \"Superego Industries\",\n      \"origin_country\": \"US\"\n    }\n  ],\n  \"production_countries\": [\n    {\n      \"iso_3166_1\": \"GB\",\n      \"name\": \"United Kingdom\"\n    },\n    {\n      \"iso_3166_1\": \"US\",\n      \"name\": \"United States\"\n    }\n  ],\n  \"seasons\": [\n    {\n      \"air_date\": \"2026-03-25\",\n      \"episode_count\": 6,\n      \"id\": 399319,\n      \"name\": \"Miniseries\",\n      \"overview\": \"Struggling actor Shah Latif's last chance to hit it big comes in the form of an audition of a lifetime. Over the course of four wild days, his life spirals out of control and his family, ex-lover and the entire world weigh in on whether he is the right man for the job.\",\n      \"poster_path\": \"/gX9zWmUnrjCZEPpultvvFtSUb93.jpg\",\n      \"season_number\": 1,\n      \"vote_average\": 5.2\n    }\n  ],\n  \"softcore\": false,\n  \"spoken_languages\": [\n    {\n      \"english_name\": \"English\",\n      \"iso_639_1\": \"en\",\n      \"name\": \"English\"\n    },\n    {\n      \"english_name\": \"Urdu\",\n      \"iso_639_1\": \"ur\",\n      \"name\": \"اردو\"\n    }\n  ],\n  \"status\": \"Ended\",\n  \"tagline\": \"\",\n  \"type\": \"Miniseries\",\n  \"vote_average\": 6.5,\n  \"vote_count\": 53\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Movie Genres List",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/genre/movie/list?language=en",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "genre",
+            "movie",
+            "list"
+          ],
+          "query": [
+            {
+              "key": "language",
+              "value": "en"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Movie Genres List",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/genre/movie/list?language=en",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "genre",
+                "movie",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:18:19 GMT"
+            },
+            {
+              "key": "x-az",
+              "value": "us-east-1a"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=9479"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "x-task-id",
+              "value": "a5345c0c43274328b750b41079aef0ac"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"98d6f4fb3a0e0c77544a7277f32baebb720f7ca199b3337cabd037072c0449ea\""
+            },
+            {
+              "key": "x-cache",
+              "value": "Hit from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 63f2129c9b5b147756a13dbcdad68422.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "MXP53-P4"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "DqXGImEpI-MgjNSbw4rToqiRNTr-ZveFE2Y7FnCtPM-W6pN6KMRKWw=="
+            },
+            {
+              "key": "age",
+              "value": "1889"
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"genres\": [\n    {\n      \"id\": 28,\n      \"name\": \"Action\"\n    },\n    {\n      \"id\": 12,\n      \"name\": \"Adventure\"\n    },\n    {\n      \"id\": 16,\n      \"name\": \"Animation\"\n    },\n    {\n      \"id\": 35,\n      \"name\": \"Comedy\"\n    },\n    {\n      \"id\": 80,\n      \"name\": \"Crime\"\n    },\n    {\n      \"id\": 99,\n      \"name\": \"Documentary\"\n    },\n    {\n      \"id\": 18,\n      \"name\": \"Drama\"\n    },\n    {\n      \"id\": 10751,\n      \"name\": \"Family\"\n    },\n    {\n      \"id\": 14,\n      \"name\": \"Fantasy\"\n    },\n    {\n      \"id\": 36,\n      \"name\": \"History\"\n    },\n    {\n      \"id\": 27,\n      \"name\": \"Horror\"\n    },\n    {\n      \"id\": 10402,\n      \"name\": \"Music\"\n    },\n    {\n      \"id\": 9648,\n      \"name\": \"Mystery\"\n    },\n    {\n      \"id\": 10749,\n      \"name\": \"Romance\"\n    },\n    {\n      \"id\": 878,\n      \"name\": \"Science Fiction\"\n    },\n    {\n      \"id\": 10770,\n      \"name\": \"TV Movie\"\n    },\n    {\n      \"id\": 53,\n      \"name\": \"Thriller\"\n    },\n    {\n      \"id\": 10752,\n      \"name\": \"War\"\n    },\n    {\n      \"id\": 37,\n      \"name\": \"Western\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Discover Movies by Genre",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/discover/movie?with_genres={genre_id}&sort_by=popularity.desc",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "discover",
+            "movie"
+          ],
+          "query": [
+            {
+              "key": "with_genres",
+              "value": "{genre_id}"
+            },
+            {
+              "key": "sort_by",
+              "value": "popularity.desc"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Discover Movies by Genre",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/genre/movie/list?language=en",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "genre",
+                "movie",
+                "list"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:18:19 GMT"
+            },
+            {
+              "key": "x-az",
+              "value": "us-east-1a"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=9479"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "x-task-id",
+              "value": "a5345c0c43274328b750b41079aef0ac"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"98d6f4fb3a0e0c77544a7277f32baebb720f7ca199b3337cabd037072c0449ea\""
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "K_zEmJFaQEITOhQ_0C3JBUb97JzvMhlnbYjqoEWXaPS6j5BALWb3lA=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"genres\": [\n    {\n      \"id\": 28,\n      \"name\": \"Action\"\n    },\n    {\n      \"id\": 12,\n      \"name\": \"Adventure\"\n    },\n    {\n      \"id\": 16,\n      \"name\": \"Animation\"\n    },\n    {\n      \"id\": 35,\n      \"name\": \"Comedy\"\n    },\n    {\n      \"id\": 80,\n      \"name\": \"Crime\"\n    },\n    {\n      \"id\": 99,\n      \"name\": \"Documentary\"\n    },\n    {\n      \"id\": 18,\n      \"name\": \"Drama\"\n    },\n    {\n      \"id\": 10751,\n      \"name\": \"Family\"\n    },\n    {\n      \"id\": 14,\n      \"name\": \"Fantasy\"\n    },\n    {\n      \"id\": 36,\n      \"name\": \"History\"\n    },\n    {\n      \"id\": 27,\n      \"name\": \"Horror\"\n    },\n    {\n      \"id\": 10402,\n      \"name\": \"Music\"\n    },\n    {\n      \"id\": 9648,\n      \"name\": \"Mystery\"\n    },\n    {\n      \"id\": 10749,\n      \"name\": \"Romance\"\n    },\n    {\n      \"id\": 878,\n      \"name\": \"Science Fiction\"\n    },\n    {\n      \"id\": 10770,\n      \"name\": \"TV Movie\"\n    },\n    {\n      \"id\": 53,\n      \"name\": \"Thriller\"\n    },\n    {\n      \"id\": 10752,\n      \"name\": \"War\"\n    },\n    {\n      \"id\": 37,\n      \"name\": \"Western\"\n    }\n  ]\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Now Playing Movies",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/movie/now_playing?language=en-US&page=1",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "movie",
+            "now_playing"
+          ],
+          "query": [
+            {
+              "key": "language",
+              "value": "en-US"
+            },
+            {
+              "key": "page",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Now Playing Movies",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/movie/now_playing?language=en-US&page=1",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "movie",
+                "now_playing"
+              ],
+              "query": [
+                {
+                  "key": "language",
+                  "value": "en-US"
+                },
+                {
+                  "key": "page",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:18:44 GMT"
+            },
+            {
+              "key": "x-az",
+              "value": "us-east-1c"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=2068"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"4b993fe621a7b470925ed3cb9ad33f61f6a2d41072180b46dc84438f3c126c33\""
+            },
+            {
+              "key": "x-task-id",
+              "value": "79864e35bfad41fbbb3166b84a137e95"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 96cca37cfaf8286f3bb3d1da41bad2f6.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "zvk6ArKfds16E5RTDKysVvKIM8_ngxjjQksfFQcTSr7DW9w7NSP_Dg=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"dates\": {\n    \"maximum\": \"2027-01-06\",\n    \"minimum\": \"2026-11-25\"\n  },\n  \"page\": 1,\n  \"results\": [\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/9N21RJNwDuYJP5M0Of3mN4xG3IA.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 1003596,\n      \"title\": \"Avengers: Doomsday\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Avengers: Doomsday\",\n      \"overview\": \"Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.\",\n      \"popularity\": 922.7018,\n      \"poster_path\": \"/hMotqODyfCeyKCgZSrjAskZ10zt.jpg\",\n      \"release_date\": \"2026-12-16\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.519,\n      \"vote_count\": 1678\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/cKXBKO9H18tOB7L4WBnj29gH0tO.jpg\",\n      \"genre_ids\": [\n        35,\n        53,\n        80\n      ],\n      \"id\": 1620334,\n      \"title\": \"Revenge\",\n      \"original_language\": \"pl\",\n      \"original_title\": \"Zemsta\",\n      \"overview\": \"When a wife joins forces with her husband's ex-lover, their revenge turns into a messy but moving journey toward friendship and self-acceptance.\",\n      \"popularity\": 345.9082,\n      \"poster_path\": \"/gZr9x7N980CwcOrTYyY90Y8vokf.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 5.4,\n      \"vote_count\": 18\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg\",\n      \"genre_ids\": [\n        878,\n        18,\n        28\n      ],\n      \"id\": 1170608,\n      \"title\": \"Dune: Part Three\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune: Part Three\",\n      \"overview\": \"Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.\",\n      \"popularity\": 299.4774,\n      \"poster_path\": \"/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg\",\n      \"release_date\": \"2026-12-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.399,\n      \"vote_count\": 1026\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 1300968,\n      \"title\": \"The Hunger Games: Sunrise on the Reaping\",\n      \"original_language\": \"en\",\n      \"original_title\": \"The Hunger Games: Sunrise on the Reaping\",\n      \"overview\": \"24 years before The Hunger Games, Haymitch Abernathy enters the 50th Hunger Games, also known as the Second Quarter Quell, setting in motion a rebellion that will change Panem forever.\",\n      \"popularity\": 265.5556,\n      \"poster_path\": \"/5ffVOGY3x3Sn3jovzvycJeizpks.jpg\",\n      \"release_date\": \"2026-11-18\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.576,\n      \"vote_count\": 952\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg\",\n      \"genre_ids\": [\n        878,\n        28,\n        12\n      ],\n      \"id\": 969681,\n      \"title\": \"Spider-Man: Brand New Day\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Spider-Man: Brand New Day\",\n      \"overview\": \"Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.\",\n      \"popularity\": 254.0426,\n      \"poster_path\": \"/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg\",\n      \"release_date\": \"2026-07-29\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.394,\n      \"vote_count\": 7989\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg\",\n      \"genre_ids\": [\n        35,\n        80\n      ],\n      \"id\": 1457866,\n      \"title\": \"THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH\",\n      \"original_language\": \"en\",\n      \"original_title\": \"THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH\",\n      \"overview\": \"Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.\",\n      \"popularity\": 232.0608,\n      \"poster_path\": \"/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg\",\n      \"release_date\": \"2026-11-24\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.274,\n      \"vote_count\": 516\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/a8xudyesPoFALJ7l56MY27MJivu.jpg\",\n      \"genre_ids\": [\n        12,\n        35,\n        14,\n        28\n      ],\n      \"id\": 1260649,\n      \"title\": \"Jumanji: Open World\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Jumanji: Open World\",\n      \"overview\": \"Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.\",\n      \"popularity\": 215.5402,\n      \"poster_path\": \"/qGFuvcXqQdXS5ZNblDlVTOmK6mq.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.915,\n      \"vote_count\": 135\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/tInyP783MTHruydmJMSo7mfag1U.jpg\",\n      \"genre_ids\": [\n        28,\n        53\n      ],\n      \"id\": 1145110,\n      \"title\": \"King\",\n      \"original_language\": \"hi\",\n      \"original_title\": \"किंग\",\n      \"overview\": \"A ruthless assassin known as King finds his life taking an unexpected turn when he crosses paths with Mahek, a young woman seeking vengeance for the brutal murder of her family. As he takes her under his wing and helps her prepare for a dangerous pursuit of justice, the two find themselves drawn into a violent world of crime, buried secrets and shifting loyalties.\",\n      \"popularity\": 200.0764,\n      \"poster_path\": \"/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg\",\n      \"release_date\": \"2026-12-23\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 5.7,\n      \"vote_count\": 21\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/3yBbNsYEvhpC5IFTOie4muljvsI.jpg\",\n      \"genre_ids\": [\n        28,\n        53\n      ],\n      \"id\": 1562642,\n      \"title\": \"Ghost Soldier\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ghost Soldier\",\n      \"overview\": \"Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.\",\n      \"popularity\": 195.9293,\n      \"poster_path\": \"/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg\",\n      \"release_date\": \"2026-11-04\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.558,\n      \"vote_count\": 199\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg\",\n      \"genre_ids\": [\n        14,\n        35\n      ],\n      \"id\": 1567605,\n      \"title\": \"Ebenezer\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ebenezer\",\n      \"overview\": \"An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.\",\n      \"popularity\": 165.058,\n      \"poster_path\": \"/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg\",\n      \"release_date\": \"2026-11-11\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.502,\n      \"vote_count\": 465\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/24Ov8wnusgnzXwjV1eDm0Lzo5da.jpg\",\n      \"genre_ids\": [\n        878,\n        12\n      ],\n      \"id\": 693134,\n      \"title\": \"Dune: Part Two\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune: Part Two\",\n      \"overview\": \"Follow the mythic journey of Paul Atreides as he unites with Chani and the Fremen while on a path of revenge against the conspirators who destroyed his family. Facing a choice between the love of his life and the fate of the known universe, Paul endeavors to prevent a terrible future only he can foresee.\",\n      \"popularity\": 147.505,\n      \"poster_path\": \"/6izwz7rsy95ARzTR3poZ8H6c5pp.jpg\",\n      \"release_date\": \"2024-02-27\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.1,\n      \"vote_count\": 9558\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg\",\n      \"genre_ids\": [\n        9648,\n        53,\n        80\n      ],\n      \"id\": 1623160,\n      \"title\": \"Proxies\",\n      \"original_language\": \"es\",\n      \"original_title\": \"En nombre de otro\",\n      \"overview\": \"A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.\",\n      \"popularity\": 144.2538,\n      \"poster_path\": \"/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg\",\n      \"release_date\": \"2026-12-11\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.8,\n      \"vote_count\": 475\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/1FJ1T657TcQFqavlf4blZayajOr.jpg\",\n      \"genre_ids\": [\n        27\n      ],\n      \"id\": 1421903,\n      \"title\": \"Werwulf\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Werwulf\",\n      \"overview\": \"In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.\",\n      \"popularity\": 130.1895,\n      \"poster_path\": \"/imnkSt4PSQpxIuyiRpJCiLk3SZz.jpg\",\n      \"release_date\": \"2026-12-24\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.7,\n      \"vote_count\": 53\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/16Ofd22lSAlOxnKPffIuJiUrBm.jpg\",\n      \"genre_ids\": [\n        16,\n        878,\n        80,\n        9648\n      ],\n      \"id\": 940009,\n      \"title\": \"Ray Gunn\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Ray Gunn\",\n      \"overview\": \"In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.\",\n      \"popularity\": 129.195,\n      \"poster_path\": \"/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg\",\n      \"release_date\": \"2026-12-02\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.86,\n      \"vote_count\": 541\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg\",\n      \"genre_ids\": [\n        878,\n        12\n      ],\n      \"id\": 438631,\n      \"title\": \"Dune\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Dune\",\n      \"overview\": \"Paul Atreides, a brilliant and gifted young man born into a great destiny beyond his understanding, must travel to the most dangerous planet in the universe to ensure the future of his family and his people. As malevolent forces explode into conflict over the planet's exclusive supply of the most precious resource in existence - a commodity capable of unlocking humanity's greatest potential - only those who can conquer their fear will survive.\",\n      \"popularity\": 112.8489,\n      \"poster_path\": \"/v1tRXZ4JtD2Iv6fjkPvT4GiwslV.jpg\",\n      \"release_date\": \"2021-09-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.8,\n      \"vote_count\": 16548\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/o8d54pvtPMYQdR5uPSYaMzKZJdB.jpg\",\n      \"genre_ids\": [\n        878,\n        12,\n        35\n      ],\n      \"id\": 687163,\n      \"title\": \"Project Hail Mary\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Project Hail Mary\",\n      \"overview\": \"Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.\",\n      \"popularity\": 105.8926,\n      \"poster_path\": \"/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg\",\n      \"release_date\": \"2026-03-15\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 8.594,\n      \"vote_count\": 9536\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/nk8aBmkVxE4ALlmM7uvh7GjNMAb.jpg\",\n      \"genre_ids\": [\n        10749,\n        18,\n        878\n      ],\n      \"id\": 1318314,\n      \"title\": \"Irandu Vaanam\",\n      \"original_language\": \"ta\",\n      \"original_title\": \"இரண்டு வானம்\",\n      \"overview\": \"In a quiet hill town, compassionate radio jockey Kayal uses her broadcasts to help strangers through their struggles. Her world changes when she crosses paths with Jeeva, a mysterious man concealing his true identity. As their unexpected bond deepens, hidden truths and past complications resurface to test their love.\",\n      \"popularity\": 100.2451,\n      \"poster_path\": \"/3ltwyyeJIOW5TLSONFis2e7756F.jpg\",\n      \"release_date\": \"2026-12-25\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 9.8,\n      \"vote_count\": 11\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/ks72NqTPhpupk207NXiqmZIQQVI.jpg\",\n      \"genre_ids\": [\n        28,\n        12,\n        14\n      ],\n      \"id\": 656908,\n      \"title\": \"Ramayana: Rise of a Legend\",\n      \"original_language\": \"hi\",\n      \"original_title\": \"रामायणम्\",\n      \"overview\": \"An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.\",\n      \"popularity\": 87.7609,\n      \"poster_path\": \"/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg\",\n      \"release_date\": \"2026-11-05\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.407,\n      \"vote_count\": 135\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/nubnNXuMArUhiDW1nUevGsG65x9.jpg\",\n      \"genre_ids\": [\n        35,\n        10749\n      ],\n      \"id\": 1400336,\n      \"title\": \"Focker In-Law\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Focker In-Law\",\n      \"overview\": \"Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.\",\n      \"popularity\": 80.5156,\n      \"poster_path\": \"/3WwPnzMEOKgNQA8rd5MFLSbUZZx.jpg\",\n      \"release_date\": \"2026-11-21\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 6.8,\n      \"vote_count\": 224\n    },\n    {\n      \"adult\": false,\n      \"backdrop_path\": \"/egKlexikp6Gty2xgd7TacPnS3oF.jpg\",\n      \"genre_ids\": [\n        27,\n        53,\n        878\n      ],\n      \"id\": 1400940,\n      \"title\": \"Clayface\",\n      \"original_language\": \"en\",\n      \"original_title\": \"Clayface\",\n      \"overview\": \"Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.\",\n      \"popularity\": 72.2088,\n      \"poster_path\": \"/9l1NuFjel2j89hiuiJbsxfblqjy.jpg\",\n      \"release_date\": \"2026-10-19\",\n      \"softcore\": false,\n      \"video\": false,\n      \"vote_average\": 7.718,\n      \"vote_count\": 1381\n    }\n  ],\n  \"total_pages\": 251,\n  \"total_results\": 5017\n}"
+        }
+      ]
+    },
+    {
+      "name": "Get Person Details",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "https://api.themoviedb.org/3/person/1892",
+          "protocol": "https",
+          "host": [
+            "api",
+            "themoviedb",
+            "org"
+          ],
+          "path": [
+            "3",
+            "person",
+            "1892"
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "Get Person Details",
+          "originalRequest": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://api.themoviedb.org/3/person/{{person_id}}",
+              "protocol": "https",
+              "host": [
+                "api",
+                "themoviedb",
+                "org"
+              ],
+              "path": [
+                "3",
+                "person",
+                "{{person_id}}"
+              ]
+            }
+          },
+          "status": "",
+          "code": 200,
+          "_postman_previewlanguage": "json",
+          "header": [
+            {
+              "key": ":status",
+              "value": "200"
+            },
+            {
+              "key": "content-type",
+              "value": "application/json;charset=utf-8"
+            },
+            {
+              "key": "date",
+              "value": "Wed, 30 Dec 2026 23:21:50 GMT"
+            },
+            {
+              "key": "etag",
+              "value": "W/\"844db3e4783d415b47c9100fc2ebca572047f9e6b784473fe8e8962c89d0029d\""
+            },
+            {
+              "key": "content-encoding",
+              "value": "gzip"
+            },
+            {
+              "key": "server",
+              "value": "openresty"
+            },
+            {
+              "key": "x-gateway-cache-status",
+              "value": "HIT"
+            },
+            {
+              "key": "cache-control",
+              "value": "public, max-age=23243"
+            },
+            {
+              "key": "x-cache",
+              "value": "Miss from cloudfront"
+            },
+            {
+              "key": "via",
+              "value": "1.1 cbfb07f178c3c799671e18d12c1b76c0.cloudfront.net (CloudFront)"
+            },
+            {
+              "key": "x-amz-cf-pop",
+              "value": "BRU51-P1"
+            },
+            {
+              "key": "alt-svc",
+              "value": "h3=\":443\"; ma=86400"
+            },
+            {
+              "key": "x-amz-cf-id",
+              "value": "0W5d0V9Ffp1D9ZleHJ3Pnr5167wICJTmoNn-HSUR0eg4fpPUAzPhMw=="
+            },
+            {
+              "key": "vary",
+              "value": "Origin"
+            }
+          ],
+          "cookie": [],
+          "body": "{\n  \"adult\": false,\n  \"also_known_as\": [\n    \"Riz MC\",\n    \"Rizwan Ahmed\"\n  ],\n  \"biography\": \"Rizwan Ahmed (born 1 December 1982) is a British actor and rapper. He has received several awards, including an Academy Award and a Primetime Emmy Award, and nominations for two Golden Globe Awards and two British Academy Film Awards. In 2017, he was named by Time as one of the most influential people in the world. He also created the TV series Englistan in 2018 for the BBC, which was also his writing debut.\\n\\nAfter studying acting at the Royal Central School of Speech and Drama, Ahmed began his acting career with independent films such as The Road to Guantanamo (2006), Shifty (2008), Four Lions (2010), Trishna (2011), and The Reluctant Fundamentalist (2012). He had his break-out role in Nightcrawler (2014), which led to roles in the 2016 big-budget films Jason Bourne and Rogue One. For starring as a young man accused of murder in the HBO miniseries The Night Of (2016), Ahmed won the Primetime Emmy Award for Outstanding Lead Actor in a Limited Series. He received another Emmy nomination in the same year for his guest role in Girls. He went on to play Carlton Drake in the superhero film Venom (2018) and a drummer who loses his hearing in the drama film Sound of Metal (2019). The latter earned him a nomination for the Academy Award for Best Actor. He produced, co-wrote, and starred in Mogul Mowgli (2020), which earned a nomination for the BAFTA Award for Outstanding British Film.\\n\\nAs a rapper, Ahmed is a member of the Swet Shop Boys, and has earned critical acclaim with the hip-hop albums Microscope and Cashmere, and commercial success featuring in the Billboard 200 chart-topping Hamilton Mixtape, with his song \\\"Immigrants (We Get the Job Done)\\\" winning an MTV Video Music Award. His second studio album, The Long Goodbye, was accompanied by a short film of the same name, which won him the Academy Award for Best Live Action Short Film.\\n\\nDescription above from the Wikipedia article Riz Ahmed, licensed under CC-BY-SA, full list of contributors on Wikipedia.\",\n  \"birthday\": \"1982-12-01\",\n  \"deathday\": null,\n  \"gender\": 2,\n  \"homepage\": null,\n  \"id\": 53240,\n  \"imdb_id\": \"nm1981893\",\n  \"known_for_department\": \"Acting\",\n  \"name\": \"Riz Ahmed\",\n  \"place_of_birth\": \"Wembley, London, England, UK\",\n  \"popularity\": 3.8752,\n  \"profile_path\": \"/iA0Nstny5ZUeYQ5dkKS1bonDuyj.jpg\"\n}"
+        }
+      ]
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{bearer_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "event": [
+    {
+      "listen": "test",
+      "script": {
+        "exec": [
+          " pm.test(\"Status code is 200\", function () {",
+          "        pm.response.to.have.status(200);",
+          "    });"
+        ],
+        "type": "text/javascript"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "obsession_movie_id",
+      "value": ""
+    },
+    {
+      "key": "tv_show_id",
+      "value": ""
+    },
+    {
+      "key": "person_id",
+      "value": ""
+    },
+    {
+      "key": "json_web_token_0h7b",
+      "secret": true
+    },
+    {
+      "key": "request_token",
+      "value": ""
+    }
+  ]
+}
