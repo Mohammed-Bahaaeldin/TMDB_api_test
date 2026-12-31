@@ -97,8 +97,6 @@ pm.test("Status code is 200", function () {
 });
 ```
 
-The exported request-level test scripts are empty where present. No assertions for response schema, required fields, data types, search-result contents, or database state are defined in the exported collection. Accordingly, this collection should be described as an API request and basic HTTP status-validation collection, rather than as a comprehensive automated test suite.
-
 ## Scope and limitations
 
 This collection currently contains GET requests and a basic HTTP `200` status assertion. The export does not show request-body testing, negative or boundary scenarios, response-schema validation, chained workflows, or a broader set of automated assertions.
